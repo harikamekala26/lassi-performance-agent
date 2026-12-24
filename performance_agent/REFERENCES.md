@@ -1,73 +1,81 @@
-# Implementation Sources and References
-
-## Code provenance
-
-The performance agent is a custom research implementation
-developed for this project with AI-assisted coding and
-iterative testing.
-
-No external research implementation is known to have been
-copied into the agent. This statement is based on the
-development history available for this repository, not a
-formal third-party code similarity audit.
-
-The original LASSI source, benchmark programs and binary I/O
-harness come from the team's LASSI-DF repository.
-
-Base revision: 465c8f8
-
-The deterministic optimization candidates were developed for
-these experiments using standard compiler optimization
-techniques. The archived LLM candidates were generated using
-the configured language model.
-
-## Implementation mapping
-
-| Component | Origin |
-| --- | --- |
-| Agent controller and candidate generation | Custom implementation |
-| Compiler feedback and recovery | Custom implementation |
-| Candidate ranking and acceptance | Custom implementation |
-| Correctness evaluation | Custom checks and existing LASSI oracle interfaces |
-| Loop unrolling | Standard compiler optimization |
-| Loop interchange | Standard loop transformation |
-| Column blocking and cache tiling | Standard locality optimizations |
-| CPU reference workloads | Existing LASSI benchmark suite |
-| Binary I/O harness | Existing LASSI implementation |
-| Sandbox integration | Existing LASSI execution interfaces |
-| CPU replay and experiment scripts | Custom implementation |
-| LLM-generated candidates | Qwen2.5-Coder 7B |
+# References and Code Provenance
 
 ## Research references
 
-1. Massinissa Merouani, Islem Kara Bernou, and Riyadh Baghdadi.
-   Agentic Auto-Scheduling: An Experimental Study of LLM-Guided
-   Loop Optimization. PACT, 2025.
+1. Merouani, M., Kara Bernou, I., and Baghdadi, R.
+   Agentic Auto-Scheduling: An Experimental Study of
+   LLM-Guided Loop Optimization. PACT, 2025.
    https://arxiv.org/abs/2511.00592
 
-   ComPilot provides a research reference for iterative
-   optimization guided by compiler and performance feedback.
+   Reference for compiler-guided iterative optimization.
 
-2. Alexander Shypula et al.
+2. Shypula, A., et al.
    Learning Performance-Improving Code Edits.
+   ICLR, 2024.
    https://arxiv.org/abs/2302.07867
 
-   Related work on LLM-based program optimization and
-   reliable performance evaluation.
+   Related work on LLM-based program optimization.
 
-3. Kazushige Goto and Robert A. van de Geijn.
+3. Wolf, M. E., and Lam, M. S.
+   A Data Locality Optimizing Algorithm.
+   PLDI, 1991.
+   https://doi.org/10.1145/113445.113449
+
+   Background for loop interchange and tiling.
+
+4. Goto, K., and van de Geijn, R. A.
    Anatomy of High-Performance Matrix Multiplication.
    ACM Transactions on Mathematical Software, 2008.
    https://doi.org/10.1145/1356052.1356053
 
-   Background on cache locality and blocked matrix multiplication.
+   Background for cache blocking and matrix multiplication.
 
-4. Binyuan Hui et al.
-   Qwen2.5-Coder Technical Report, 2024.
-   https://arxiv.org/abs/2409.12186
+5. Kalibera, T., and Jones, R. E.
+   Rigorous Benchmarking in Reasonable Time.
+   ISMM, 2013.
+   https://doi.org/10.1145/2464157.2464160
 
-   Reference for the model used in the local LLM experiments.
+   Related work on repeatable performance measurements.
 
-These papers describe relevant methods and research directions.
-They are not claims that their source implementations were
-incorporated into this project.
+## Models
+
+- Qwen2.5-Coder 7B
+  Hui, B., et al. Qwen2.5-Coder Technical Report, 2024.
+  https://arxiv.org/abs/2409.12186
+
+  Used for local candidate-generation experiments.
+
+- EXAONE 4.5
+  https://arxiv.org/abs/2604.08644
+
+  Reference for the earlier standalone model experiments;
+  individual run identities should be checked against
+  the archived experiment records.
+
+## Code provenance
+
+The performance agent, optimization controller, candidate
+evaluation, acceptance policy and replay scripts were
+developed for this research project using AI-assisted
+coding and iterative testing.
+
+The existing LASSI framework and reference workloads
+come from the team's repository:
+
+https://github.com/JoeMad21/LASSI-DF
+
+Base revision: 465c8f8
+
+The LASSI integration adapters reuse the existing execution,
+sandbox and numerical oracle interfaces.
+
+Loop unrolling, loop interchange, column blocking and
+cache tiling are established optimization techniques.
+
+The papers above provide research context. Their source
+implementations are not known to have been copied into
+this project. No formal code similarity audit was performed.
+
+The measured matrix multiplication improvements in the
+LASSI CPU replay come from deterministic transformations.
+They should not be attributed to LLM-generated candidates.
