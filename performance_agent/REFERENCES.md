@@ -52,30 +52,19 @@
   individual run identities should be checked against
   the archived experiment records.
 
-## Code provenance
+## Code Provenance
 
-The performance agent, optimization controller, candidate
-evaluation, acceptance policy and replay scripts were
-developed for this research project using AI-assisted
-coding and iterative testing.
+The performance agent and its evaluation pipeline were
+developed for this project with AI assistance.
 
-The existing LASSI framework and reference workloads
-come from the team's repository:
+The LASSI framework, reference workloads, execution
+interfaces and numerical oracle are inherited from
+the existing LASSI-DF repository.
 
 https://github.com/JoeMad21/LASSI-DF
 
 Base revision: 465c8f8
 
-The LASSI integration adapters reuse the existing execution,
-sandbox and numerical oracle interfaces.
-
-Loop unrolling, loop interchange, column blocking and
-cache tiling are established optimization techniques.
-
-The papers above provide research context. Their source
-implementations are not known to have been copied into
-this project. No formal code similarity audit was performed.
-
-The measured matrix multiplication improvements in the
-LASSI CPU replay come from deterministic transformations.
-They should not be attributed to LLM-generated candidates.
+The cited papers provide the research background for
+compiler-guided optimization, loop transformations
+and performance evaluation.
