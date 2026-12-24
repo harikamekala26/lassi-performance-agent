@@ -1,0 +1,82 @@
+{
+  "integrated_validation": {
+    "path": "runs/final-integrated-validation-72a8a6f6102b/integration-report.json",
+    "sha256": "966326d9ed890923c0e3f5a96c8d87021908182457fa1c231027656cecabf9e1",
+    "bytes": 2011980
+  },
+  "transpose_direct": {
+    "path": "runs/live-transpose-isolated-comparison-d0c5b40e0469/validation-report.json",
+    "sha256": "987e3b90acd3d6714f75c6cf9b81a048aa420784cc1bdf21a653b229cfc254f8",
+    "bytes": 41704
+  },
+  "transpose_adapter": {
+    "path": "runs/live-transpose-adapter-386af05dd1cc/validation-report.json",
+    "sha256": "44db8274f02a9576f9fdde2a376871875137a83970cd25323351cd57c77a1467",
+    "bytes": 36945
+  },
+  "matmul_adapter": {
+    "path": "runs/live-matmul-adapter-corrected-1bd351805b32/validation-report.json",
+    "sha256": "19ce7da940fd3c42595c735a1fb894736fce4aec29ead6ca59681aece1491801",
+    "bytes": 1287792
+  },
+  "four_workload_generation": {
+    "path": "runs/unattended-four-workload-generation-ad9376e49db6/generation-summary.json",
+    "sha256": "9d0db3c427efda46d89102ad569e4455f76caa769f7719151d9f75716c432e05",
+    "bytes": 22192
+  },
+  "compiler_validation": {
+    "path": "runs/four-workload-compiler-validation-1aaa83833690/compiler-report.json",
+    "sha256": "bc139f3c5fcfca730a073d5bc72326776143558eb1653875b0f953deb8b402bb",
+    "bytes": 9506
+  },
+  "compiler_recovery": {
+    "path": "runs/four-workload-compiler-recovery-cde435866c88/recovery-report.json",
+    "sha256": "f7e96facc25a79d40ee032a030c496544398b53c7bb8aa2a08619b500dedfdaa",
+    "bytes": 3904
+  },
+  "candidate_evaluation": {
+    "path": "runs/four-workload-candidate-evaluation-578da6215007/evaluation-report.json",
+    "sha256": "ed994e6cae6939c604fb6dfa93a2d435e9d3142df002c100ef4cf36452b63dcb",
+    "bytes": 1026193
+  },
+  "live_recovery": {
+    "path": "runs/live-recovery-controller-1a60acf29321/controller/recovery-controller-report.json",
+    "sha256": "55b10bc9eb0f4306b4c0c574bd757a714c73c75d34c40f4b108f6f3a38c3a2a2",
+    "bytes": 184715
+  },
+  "resumed_recovery": {
+    "path": "runs/resumed-live-recovery-fc67cc2fceae/resume-report.json",
+    "sha256": "c292f9a50e9eb076a0bbe6597aafdb529ec15082c96878e8450fc56f5f5befa6",
+    "bytes": 154970
+  },
+  "controlled_research": {
+    "path": "runs/consolidated-research-2d2912d3e2a5/research-summary.json",
+    "sha256": "a08e81fc1c2c1b64b38b762284fcc566e896d5d0a946e9a5c3cbf8d5c9a9509d",
+    "bytes": 18230
+  },
+  "matmul_hybrid": {
+    "path": "runs/matmul-optimized-hybrid-29ec1e66d6bf/research-report.json",
+    "sha256": "8f3835185f8a4ce9725297388574bbc15d513e9bdc910c62ca29b7dd85f6475f",
+    "bytes": 1038363
+  },
+  "matmul_direct": {
+    "path": "runs/matmul-llm-evaluation-8e7b24df6f6f/research-report.json",
+    "sha256": "1f334b019f805972dc354d772d1870050c9dab1f89fe8e0614fa93f187b0f6b3",
+    "bytes": 14214
+  },
+  "stencil_reduction": {
+    "path": "runs/stencil-reduction-llm-evaluation-8afadfd0ed9b/research-report.json",
+    "sha256": "dd78bcbf64cfd4be7e9fde27084d6ca7df2f75e63f1177f292ca75de75ce417b",
+    "bytes": 340176
+  },
+  "shared_controller": {
+    "path": "runs/unified-controller-live-8d9d24384766/controller-validation.json",
+    "sha256": "0c4ace157d7e9f9eb0922d795d8af70bf00459d675b33b7a7d2ec74002cb7431",
+    "bytes": 1621411
+  },
+  "deterministic_shared": {
+    "path": "runs/stencil-reduction-experiments-07ab47a8c060/research-report.json",
+    "sha256": "87dd5273a3f6d3cf5dec3e6b1af566d772bf59b8919810bb6ee465496833867f",
+    "bytes": 1515202
+  }
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/benchmark-sources/baseline.cpp",
+    "sha256": "c06e8191c6376bd8bfd5886c2c90c830ef014ce462230f23d756f8212a814e20",
+    "bytes": 1346
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/benchmark-sources/benchmark.py",
+    "sha256": "bc906b9671d99691b0062e3ec0abefb4a3910710e710a7979e09aae10e465ef2",
+    "bytes": 2376
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/benchmark-sources/det-no-zero-init.cpp",
+    "sha256": "ed481f8348658e048b66ce84ff39f81b3ddd8a5373742fb0a146f9bb6bce72ff",
+    "bytes": 1380
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/benchmark-sources/det-unroll-4.cpp",
+    "sha256": "2107c6168c1d13df1afdcaa514f9de67e877a72064cc3f30467fd0bfba6795c1",
+    "bytes": 1777
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/benchmark-sources/det-unroll-8.cpp",
+    "sha256": "23e11d0c57d06dc30bd90512264a93a6de92ed8e136c4335c24eb47c6cfcb87b",
+    "bytes": 2157
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/benchmark-sources/lassi_io.h",
+    "sha256": "de51ccc4c6d9d2369e69080fe7de66244bea7d5dca1f3acccdd33845a4037de5",
+    "bytes": 16207
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/candidates/det-no-zero-init/prefix_sum.cpp",
+    "sha256": "ed481f8348658e048b66ce84ff39f81b3ddd8a5373742fb0a146f9bb6bce72ff",
+    "bytes": 1380
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/candidates/det-unroll-4/prefix_sum.cpp",
+    "sha256": "2107c6168c1d13df1afdcaa514f9de67e877a72064cc3f30467fd0bfba6795c1",
+    "bytes": 1777
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/candidates/det-unroll-8/prefix_sum.cpp",
+    "sha256": "23e11d0c57d06dc30bd90512264a93a6de92ed8e136c4335c24eb47c6cfcb87b",
+    "bytes": 2157
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/candidates/llm-1/prefix_sum.cpp",
+    "sha256": "21e8bf13a5acaead484e85d1c48df469ab71a5eb2654bb68fb8037498643fea1",
+    "bytes": 900
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/candidates/llm-2/prefix_sum.cpp",
+    "sha256": "21e8bf13a5acaead484e85d1c48df469ab71a5eb2654bb68fb8037498643fea1",
+    "bytes": 900
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/candidates/llm-3/prefix_sum.cpp",
+    "sha256": "c06e8191c6376bd8bfd5886c2c90c830ef014ce462230f23d756f8212a814e20",
+    "bytes": 1346
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/cases.json",
+    "sha256": "f0a63abbdbe4f0ebd043f16eef1a35b18f0d436a7023ac58cb60982bc2982352",
+    "bytes": 1962
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/reviewed-sources/det-no-zero-init.cpp",
+    "sha256": "ed481f8348658e048b66ce84ff39f81b3ddd8a5373742fb0a146f9bb6bce72ff",
+    "bytes": 1380
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/reviewed-sources/det-unroll-4.cpp",
+    "sha256": "2107c6168c1d13df1afdcaa514f9de67e877a72064cc3f30467fd0bfba6795c1",
+    "bytes": 1777
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/reviewed-sources/det-unroll-8.cpp",
+    "sha256": "23e11d0c57d06dc30bd90512264a93a6de92ed8e136c4335c24eb47c6cfcb87b",
+    "bytes": 2157
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/reviewed-sources/lassi_io.h",
+    "sha256": "de51ccc4c6d9d2369e69080fe7de66244bea7d5dca1f3acccdd33845a4037de5",
+    "bytes": 16207
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/source/lassi_io.h",
+    "sha256": "de51ccc4c6d9d2369e69080fe7de66244bea7d5dca1f3acccdd33845a4037de5",
+    "bytes": 16207
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/source/prefix_sum.cpp",
+    "sha256": "c06e8191c6376bd8bfd5886c2c90c830ef014ce462230f23d756f8212a814e20",
+    "bytes": 1346
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/source-hashes.txt",
+    "sha256": "f2f4205d9e2026a05fba20575b9ed86f295b46204f4ce479e39681a9a0e34c68",
+    "bytes": 284
+  },
+  {
+    "workload": "prefix_sum",
+    "path": "prefix_sum/source-review.json",
+    "sha256": "88e3a391d8c71b83ebfc026ad83455b6625181f677d7b335b9a1865c6faccb34",
+    "bytes": 425
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/benchmark-source-hashes.txt",
+    "sha256": "cca2d9c86cdb49b056b4c8c57ebe5ba8e663685806736e999fd3e8e3f1d80697",
+    "bytes": 965
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/benchmark-sources/baseline.cpp",
+    "sha256": "9b7273bccc03231b048c4c8192f817bee7249fb2f4d1432294ad84e6b601c215",
+    "bytes": 3835
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/benchmark-sources/benchmark.py",
+    "sha256": "7419757dd99f6128d00f1d418dc343018489f077d24c429f2dcedb526e2f46c4",
+    "bytes": 3079
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/benchmark-sources/det-cache-tiling.cpp",
+    "sha256": "fc6d678818f92e703ca1c0037e9fdf302645def2e3814d5d66ee24c0482be369",
+    "bytes": 4553
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/benchmark-sources/det-column-blocking.cpp",
+    "sha256": "deb77d91e1a5890776763e481305be72348ad4ab4aef0bf249ac3728454d4649",
+    "bytes": 3998
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/benchmark-sources/det-loop-interchange.cpp",
+    "sha256": "3231bbca1b2bb8fcca487b317e22a944c4953a46a0ca04c15df07e93cb81b0d2",
+    "bytes": 3782
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/benchmark-sources/lassi_io.h",
+    "sha256": "de51ccc4c6d9d2369e69080fe7de66244bea7d5dca1f3acccdd33845a4037de5",
+    "bytes": 16207
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/candidates/det-cache-tiling/matmul.cpp",
+    "sha256": "fc6d678818f92e703ca1c0037e9fdf302645def2e3814d5d66ee24c0482be369",
+    "bytes": 4553
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/candidates/det-column-blocking/matmul.cpp",
+    "sha256": "deb77d91e1a5890776763e481305be72348ad4ab4aef0bf249ac3728454d4649",
+    "bytes": 3998
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/candidates/det-loop-interchange/matmul.cpp",
+    "sha256": "3231bbca1b2bb8fcca487b317e22a944c4953a46a0ca04c15df07e93cb81b0d2",
+    "bytes": 3782
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/candidates/llm-1/matmul.cpp",
+    "sha256": "d32601bea333771025340fe5fbd3ee9ae0af803a91a7ec52bc4bf0b3a79866e5",
+    "bytes": 3276
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/candidates/llm-2/matmul.cpp",
+    "sha256": "d32601bea333771025340fe5fbd3ee9ae0af803a91a7ec52bc4bf0b3a79866e5",
+    "bytes": 3276
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/candidates/llm-3/matmul.cpp",
+    "sha256": "d32601bea333771025340fe5fbd3ee9ae0af803a91a7ec52bc4bf0b3a79866e5",
+    "bytes": 3276
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/cases.json",
+    "sha256": "247de7491fe63bae86e64b32a76352a7e19a18438b9955de0bc3fcf5b6fe9a24",
+    "bytes": 3039
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/confirmation-source-hashes.txt",
+    "sha256": "d0cf30abcf239faeed98d2d6178c7eb49922153f05ee78dc37f3e6e89661a281",
+    "bytes": 642
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/confirmation-sources/baseline.cpp",
+    "sha256": "9b7273bccc03231b048c4c8192f817bee7249fb2f4d1432294ad84e6b601c215",
+    "bytes": 3835
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/confirmation-sources/benchmark.py",
+    "sha256": "ce37eec8a493aecd433b9acd43ec5fca17a71c3c0ce150931f403e5ca05b05fa",
+    "bytes": 3017
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/confirmation-sources/det-cache-tiling.cpp",
+    "sha256": "fc6d678818f92e703ca1c0037e9fdf302645def2e3814d5d66ee24c0482be369",
+    "bytes": 4553
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/confirmation-sources/lassi_io.h",
+    "sha256": "de51ccc4c6d9d2369e69080fe7de66244bea7d5dca1f3acccdd33845a4037de5",
+    "bytes": 16207
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/input-hashes.txt",
+    "sha256": "6c1c540c74713c7c98e2be7900fde32c00094fe4aa709522817416e62a8e2aba",
+    "bytes": 7432
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/reviewed-source-hashes.txt",
+    "sha256": "7e4eaf92afb726bd2f069096247ee919ae798139faad1d523e3407f4797d1836",
+    "bytes": 649
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/reviewed-sources/det-cache-tiling.cpp",
+    "sha256": "fc6d678818f92e703ca1c0037e9fdf302645def2e3814d5d66ee24c0482be369",
+    "bytes": 4553
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/reviewed-sources/det-column-blocking.cpp",
+    "sha256": "deb77d91e1a5890776763e481305be72348ad4ab4aef0bf249ac3728454d4649",
+    "bytes": 3998
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/reviewed-sources/det-loop-interchange.cpp",
+    "sha256": "3231bbca1b2bb8fcca487b317e22a944c4953a46a0ca04c15df07e93cb81b0d2",
+    "bytes": 3782
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/reviewed-sources/lassi_io.h",
+    "sha256": "de51ccc4c6d9d2369e69080fe7de66244bea7d5dca1f3acccdd33845a4037de5",
+    "bytes": 16207
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/source/baseline.cpp",
+    "sha256": "9b7273bccc03231b048c4c8192f817bee7249fb2f4d1432294ad84e6b601c215",
+    "bytes": 3835
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/source/lassi_io.h",
+    "sha256": "de51ccc4c6d9d2369e69080fe7de66244bea7d5dca1f3acccdd33845a4037de5",
+    "bytes": 16207
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/source-hashes.txt",
+    "sha256": "a78fd3fa0d99ea9931533c7d9ea0bf17503b9cbef8aa48ec4786006f5099e7b1",
+    "bytes": 288
+  },
+  {
+    "workload": "matmul",
+    "path": "matmul/source-review.json",
+    "sha256": "d08b03988cc2014433fc8b69367594d77556a6a53df4bce8fd5c0af597b3fcad",
+    "bytes": 482
+  }
+]

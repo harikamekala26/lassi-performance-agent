@@ -1,0 +1,353 @@
+{
+  "title": "Hybrid Deterministic and LLM-Guided Performance Optimization Agent",
+  "author": "Harika Mekala",
+  "organization": "NSF SHREC, University of Florida",
+  "created_at": "2026-12-14T14:58:59.269263+00:00",
+  "status": "local-prototype-milestone-validated",
+  "workloads": {
+    "transpose": {
+      "candidate_sha256": "9a86913bcd2d8805d0b80741b7df88a1d58950afb11507560bcd7431becc932e",
+      "reference": "tile8-ji",
+      "selected": "tile8-ji",
+      "status": "rejected_performance",
+      "llm_confirmed": false,
+      "direct_speedup": 0.405764706437486,
+      "latency_reduction_percent": -146.4482455311979,
+      "measurement_type": "initial-direct-comparison",
+      "correctness_cases": 253,
+      "correctness_passed": 253,
+      "paired_trials": 10,
+      "paired_wins": 0,
+      "checkpoint_reuse_verified": true,
+      "wall_seconds": 15.90268633300002
+    },
+    "matmul": {
+      "candidate_sha256": "a8febca070d9461c42fa539398db93fc5f8ee16069e247f2adcbe9ea19274d4f",
+      "reference": "loop_interchange",
+      "selected": "llm-reviewed",
+      "status": "confirmed",
+      "llm_confirmed": true,
+      "direct_speedup": 1.5490964609770868,
+      "latency_reduction_percent": 35.44624074802587,
+      "measurement_type": "three-round-confirmation-median",
+      "correctness_cases": 1120,
+      "correctness_passed": 1120,
+      "paired_trials": 40,
+      "paired_wins": 40,
+      "checkpoint_reuse_verified": true,
+      "wall_seconds": 17.810132250000606
+    },
+    "stencil": {
+      "candidate_sha256": "808868f7670a5e92dcbc0eecd85570516e0a23b19b7db567a28601f894f348e7",
+      "reference": "baseline",
+      "selected": "llm-reviewed",
+      "status": "confirmed",
+      "llm_confirmed": true,
+      "direct_speedup": 1.3095619748826657,
+      "latency_reduction_percent": 23.63858914813114,
+      "measurement_type": "three-round-confirmation-median",
+      "correctness_cases": 1280,
+      "correctness_passed": 1280,
+      "paired_trials": 40,
+      "paired_wins": 40,
+      "checkpoint_reuse_verified": true,
+      "wall_seconds": 7.973530292001669
+    },
+    "reduction": {
+      "candidate_sha256": "af6e5353f8966cc6d1269866cd78e49dd29b475492768eb3f57db06d2040faaa",
+      "reference": "combined",
+      "selected": "combined",
+      "status": "rejected_performance",
+      "llm_confirmed": false,
+      "direct_speedup": 0.9981976736984229,
+      "latency_reduction_percent": -0.18055805468863984,
+      "measurement_type": "initial-direct-comparison",
+      "correctness_cases": 320,
+      "correctness_passed": 320,
+      "paired_trials": 10,
+      "paired_wins": 4,
+      "checkpoint_reuse_verified": true,
+      "wall_seconds": 1.832593833001738
+    }
+  },
+  "integrated_metrics": {
+    "workloads_validated": 4,
+    "confirmed_llm_candidates": 2,
+    "correctness_cases": 2973,
+    "correctness_passed": 2973,
+    "paired_trials": 100,
+    "paired_wins": 84,
+    "checkpoint_reuse_verified": 4,
+    "execution_errors": 0,
+    "wall_seconds": 51.7048129169998
+  },
+  "historical_experiments": {
+    "generation": {
+      "attempts_started": 24,
+      "completed_model_responses": 24,
+      "distinct_candidates": 8,
+      "duplicates": 16,
+      "format_rejections": 0,
+      "total_inference_seconds": 244.74574170700726
+    },
+    "generation_groups": [
+      {
+        "workload": "transpose",
+        "mode": "llm-only",
+        "attempts": 3,
+        "distinct_candidates": 1,
+        "duplicates": 2,
+        "format_rejections": 0
+      },
+      {
+        "workload": "transpose",
+        "mode": "hybrid",
+        "attempts": 3,
+        "distinct_candidates": 1,
+        "duplicates": 2,
+        "format_rejections": 0
+      },
+      {
+        "workload": "matmul",
+        "mode": "llm-only",
+        "attempts": 3,
+        "distinct_candidates": 0,
+        "duplicates": 3,
+        "format_rejections": 0
+      },
+      {
+        "workload": "matmul",
+        "mode": "hybrid",
+        "attempts": 3,
+        "distinct_candidates": 1,
+        "duplicates": 2,
+        "format_rejections": 0
+      },
+      {
+        "workload": "stencil",
+        "mode": "llm-only",
+        "attempts": 3,
+        "distinct_candidates": 1,
+        "duplicates": 2,
+        "format_rejections": 0
+      },
+      {
+        "workload": "stencil",
+        "mode": "hybrid",
+        "attempts": 3,
+        "distinct_candidates": 1,
+        "duplicates": 2,
+        "format_rejections": 0
+      },
+      {
+        "workload": "reduction",
+        "mode": "llm-only",
+        "attempts": 3,
+        "distinct_candidates": 1,
+        "duplicates": 2,
+        "format_rejections": 0
+      },
+      {
+        "workload": "reduction",
+        "mode": "hybrid",
+        "attempts": 3,
+        "distinct_candidates": 2,
+        "duplicates": 1,
+        "format_rejections": 0
+      }
+    ],
+    "compiler_validation": {
+      "candidates_processed": 8,
+      "compiled": 6,
+      "compilation_failures": 2,
+      "infrastructure_errors": 0
+    },
+    "compiler_recovery": {
+      "model_calls_completed": 2,
+      "distinct_recovery_candidates": 2,
+      "duplicates": 0,
+      "format_rejections": 0,
+      "total_inference_seconds": 32.39921437599696
+    },
+    "candidate_evaluation": {
+      "candidates_processed": 6,
+      "correctness_cases": 1880,
+      "passed_correctness_cases": 1688,
+      "elements_checked": 1300980,
+      "paired_trials": 50,
+      "paired_wins": 11,
+      "confirmed_candidates": 0
+    }
+  },
+  "implementation": {
+    "local_optimization_feedback.py": {
+      "sha256": "f75781760c6607c42217967e0dba165b0f384e76f6b711c1731770acbc59451f",
+      "lines": 267
+    },
+    "local_recovery_controller.py": {
+      "sha256": "14e318cbd635be87dbf090c89637b1e36aa0b2484597ec7bd7a59afb01fcad42",
+      "lines": 313
+    },
+    "local_ollama_provider.py": {
+      "sha256": "46006bbbd95726ab05513268eb44d2c301fb85d1515a695d6eea940baf716b4c",
+      "lines": 302
+    },
+    "local_execution_adapter.py": {
+      "sha256": "52f9563c66801d47aaa3585c37840a87bfa8e44b3ea7404ee12488f9eaf774a7",
+      "lines": 211
+    },
+    "local_workload_controller.py": {
+      "sha256": "fb77173be76f9a883f8664f0f998aea4a2a8c194294f80886ebed13a701feeb0",
+      "lines": 530
+    },
+    "local_matmul_adapter.py": {
+      "sha256": "e3edcdd8a839c4ddfaaf598dd858f416102d483084f0a2fd8d3db1095acc3d82",
+      "lines": 241
+    },
+    "local_transpose_adapter.py": {
+      "sha256": "72d08d558605fe6d207bfd7a2e3d604974e5865b982e685509f470bf57de9ed1",
+      "lines": 144
+    },
+    "local_transpose_comparison.py": {
+      "sha256": "b387a8aa2ab4a82d3dfc00c6e19dcc309f9c164353f637e19b6b9126fa5da994",
+      "lines": 274
+    },
+    "local_unified_recovery.py": {
+      "sha256": "1c2bf8e22f5009347c5b18fefb20e52e5c3b078a2844a8612db65abe5ac32439",
+      "lines": 367
+    },
+    "local_persistent_recovery.py": {
+      "sha256": "02eedc91d393142f7786c74293f8995ead93c3d3aae2fffe7cb2c4ad099c7c33",
+      "lines": 249
+    },
+    "reviewed_kernel_source.py": {
+      "sha256": "14c2d749aac5e193215bd5845c1268eb03d1a08993e3cddd24220dc0ed6b6683",
+      "lines": 56
+    },
+    "cpp_fingerprint.py": {
+      "sha256": "e02502cf8cd322827f2e079867ccbc92ef57a9f9a12909a1ddddd2ab9b1b42fd",
+      "lines": 65
+    },
+    "matmul_evaluator.py": {
+      "sha256": "27d612200eec0d9e68bc5a3e73f81cdd3121d3e75c8a2d590eca4d20d181cc6f",
+      "lines": 672
+    },
+    "matmul_controller.py": {
+      "sha256": "72ad43f8a0d63daf95f540482ed6dcbac2a2e5436454f208c17d783424178dab",
+      "lines": 513
+    },
+    "shared_kernel_evaluator.py": {
+      "sha256": "a071eae8f8a1e353d80a24c7091cf78dccaabe6d92436e903c8cbaef149cc18a",
+      "lines": 734
+    },
+    "stencil_reduction_backend.py": {
+      "sha256": "b1d494819125c6597b6f16d94bfbdb71890ff43e0a8fd41823d289b28cabf9a1",
+      "lines": 415
+    }
+  },
+  "evidence_manifest": {
+    "integrated_validation": {
+      "path": "runs/final-integrated-validation-72a8a6f6102b/integration-report.json",
+      "sha256": "966326d9ed890923c0e3f5a96c8d87021908182457fa1c231027656cecabf9e1",
+      "bytes": 2011980
+    },
+    "transpose_direct": {
+      "path": "runs/live-transpose-isolated-comparison-d0c5b40e0469/validation-report.json",
+      "sha256": "987e3b90acd3d6714f75c6cf9b81a048aa420784cc1bdf21a653b229cfc254f8",
+      "bytes": 41704
+    },
+    "transpose_adapter": {
+      "path": "runs/live-transpose-adapter-386af05dd1cc/validation-report.json",
+      "sha256": "44db8274f02a9576f9fdde2a376871875137a83970cd25323351cd57c77a1467",
+      "bytes": 36945
+    },
+    "matmul_adapter": {
+      "path": "runs/live-matmul-adapter-corrected-1bd351805b32/validation-report.json",
+      "sha256": "19ce7da940fd3c42595c735a1fb894736fce4aec29ead6ca59681aece1491801",
+      "bytes": 1287792
+    },
+    "four_workload_generation": {
+      "path": "runs/unattended-four-workload-generation-ad9376e49db6/generation-summary.json",
+      "sha256": "9d0db3c427efda46d89102ad569e4455f76caa769f7719151d9f75716c432e05",
+      "bytes": 22192
+    },
+    "compiler_validation": {
+      "path": "runs/four-workload-compiler-validation-1aaa83833690/compiler-report.json",
+      "sha256": "bc139f3c5fcfca730a073d5bc72326776143558eb1653875b0f953deb8b402bb",
+      "bytes": 9506
+    },
+    "compiler_recovery": {
+      "path": "runs/four-workload-compiler-recovery-cde435866c88/recovery-report.json",
+      "sha256": "f7e96facc25a79d40ee032a030c496544398b53c7bb8aa2a08619b500dedfdaa",
+      "bytes": 3904
+    },
+    "candidate_evaluation": {
+      "path": "runs/four-workload-candidate-evaluation-578da6215007/evaluation-report.json",
+      "sha256": "ed994e6cae6939c604fb6dfa93a2d435e9d3142df002c100ef4cf36452b63dcb",
+      "bytes": 1026193
+    },
+    "live_recovery": {
+      "path": "runs/live-recovery-controller-1a60acf29321/controller/recovery-controller-report.json",
+      "sha256": "55b10bc9eb0f4306b4c0c574bd757a714c73c75d34c40f4b108f6f3a38c3a2a2",
+      "bytes": 184715
+    },
+    "resumed_recovery": {
+      "path": "runs/resumed-live-recovery-fc67cc2fceae/resume-report.json",
+      "sha256": "c292f9a50e9eb076a0bbe6597aafdb529ec15082c96878e8450fc56f5f5befa6",
+      "bytes": 154970
+    },
+    "controlled_research": {
+      "path": "runs/consolidated-research-2d2912d3e2a5/research-summary.json",
+      "sha256": "a08e81fc1c2c1b64b38b762284fcc566e896d5d0a946e9a5c3cbf8d5c9a9509d",
+      "bytes": 18230
+    },
+    "matmul_hybrid": {
+      "path": "runs/matmul-optimized-hybrid-29ec1e66d6bf/research-report.json",
+      "sha256": "8f3835185f8a4ce9725297388574bbc15d513e9bdc910c62ca29b7dd85f6475f",
+      "bytes": 1038363
+    },
+    "matmul_direct": {
+      "path": "runs/matmul-llm-evaluation-8e7b24df6f6f/research-report.json",
+      "sha256": "1f334b019f805972dc354d772d1870050c9dab1f89fe8e0614fa93f187b0f6b3",
+      "bytes": 14214
+    },
+    "stencil_reduction": {
+      "path": "runs/stencil-reduction-llm-evaluation-8afadfd0ed9b/research-report.json",
+      "sha256": "dd78bcbf64cfd4be7e9fde27084d6ca7df2f75e63f1177f292ca75de75ce417b",
+      "bytes": 340176
+    },
+    "shared_controller": {
+      "path": "runs/unified-controller-live-8d9d24384766/controller-validation.json",
+      "sha256": "0c4ace157d7e9f9eb0922d795d8af70bf00459d675b33b7a7d2ec74002cb7431",
+      "bytes": 1621411
+    },
+    "deterministic_shared": {
+      "path": "runs/stencil-reduction-experiments-07ab47a8c060/research-report.json",
+      "sha256": "87dd5273a3f6d3cf5dec3e6b1af566d772bf59b8919810bb6ee465496833867f",
+      "bytes": 1515202
+    }
+  },
+  "missing_optional_reports": [],
+  "limitations": [
+    "All measured kernel performance is CPU-based, not Furiosa NPU performance.",
+    "The integrated validation reuses previously generated and reviewed candidates.",
+    "Historical generation, compiler recovery and integrated evaluation are separate experiments.",
+    "The final integrated experiment is not a fresh randomized deterministic-only versus LLM-only versus hybrid comparison.",
+    "Reference implementations were previously selected rather than freshly reranked.",
+    "Some historical LLM candidates received human optimization guidance or targeted repair.",
+    "Lexical duplicate detection does not establish semantic equivalence.",
+    "Persistent recovery supports candidate-level resume, not full multi-attempt generation resume.",
+    "Concurrent resume is not supported.",
+    "Transpose LLM-only dispatch and general case-level correctness feedback remain unfinished.",
+    "New stencil and reduction candidates remain subject to the existing reviewed-source restrictions.",
+    "Approval records provide local integrity checks, not cryptographically authenticated credentials.",
+    "Finite correctness testing is not a formal proof of semantic equivalence.",
+    "Production integration into the shared LASSI repository has not been performed."
+  ],
+  "additional_model_calls": 0,
+  "additional_kernel_executions": 0,
+  "git_operations": false,
+  "remote_operations": false,
+  "existing_source_integrity_verified": true,
+  "protected_files": 149
+}

@@ -1,0 +1,174 @@
+{
+  "workload": "matmul_single_core",
+  "suite": "tt-pairs-v0",
+  "architecture": "linux-arm64",
+  "compiler": "GCC 12.3.0",
+  "compiler_flags": "-O3 -fopenmp -ffp-contract=off",
+  "measurement": "end-to-end-program-latency",
+  "total_measured_pairs": 120,
+  "all_outputs_independently_verified": true,
+  "results": [
+    {
+      "candidate": "det-loop-interchange",
+      "size": 256,
+      "baseline_ms": 7.7344785,
+      "candidate_ms": 3.2662505,
+      "speedup": 2.3679991782626595,
+      "latency_reduction_pct": 57.77025561581173,
+      "paired_wins": 20,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": true,
+        "selected": "candidate",
+        "reason": "All acceptance gates passed",
+        "timing": {
+          "baseline_median_s": 0.0077344785,
+          "candidate_median_s": 0.0032662505,
+          "speedup": 2.3679991782626595,
+          "improvement_pct": 57.77025561581173,
+          "paired_wins": 20,
+          "paired_trials": 20,
+          "win_rate": 1.0,
+          "improvement_gate_passed": true,
+          "consistency_gate_passed": true
+        }
+      },
+      "confirmation_required": true
+    },
+    {
+      "candidate": "det-column-blocking",
+      "size": 256,
+      "baseline_ms": 7.538479,
+      "candidate_ms": 3.214667,
+      "speedup": 2.3450264055343832,
+      "latency_reduction_pct": 57.35655693940382,
+      "paired_wins": 20,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": true,
+        "selected": "candidate",
+        "reason": "All acceptance gates passed",
+        "timing": {
+          "baseline_median_s": 0.007538479,
+          "candidate_median_s": 0.003214667,
+          "speedup": 2.3450264055343832,
+          "improvement_pct": 57.35655693940382,
+          "paired_wins": 20,
+          "paired_trials": 20,
+          "win_rate": 1.0,
+          "improvement_gate_passed": true,
+          "consistency_gate_passed": true
+        }
+      },
+      "confirmation_required": true
+    },
+    {
+      "candidate": "det-cache-tiling",
+      "size": 256,
+      "baseline_ms": 7.6635205,
+      "candidate_ms": 3.0858544999999995,
+      "speedup": 2.483435463337627,
+      "latency_reduction_pct": 59.73319964368857,
+      "paired_wins": 20,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": true,
+        "selected": "candidate",
+        "reason": "All acceptance gates passed",
+        "timing": {
+          "baseline_median_s": 0.0076635205,
+          "candidate_median_s": 0.0030858544999999996,
+          "speedup": 2.483435463337627,
+          "improvement_pct": 59.73319964368857,
+          "paired_wins": 20,
+          "paired_trials": 20,
+          "win_rate": 1.0,
+          "improvement_gate_passed": true,
+          "consistency_gate_passed": true
+        }
+      },
+      "confirmation_required": true
+    },
+    {
+      "candidate": "det-loop-interchange",
+      "size": 640,
+      "baseline_ms": 106.69308350000001,
+      "candidate_ms": 25.6358125,
+      "speedup": 4.161876417999235,
+      "latency_reduction_pct": 75.97237640994788,
+      "paired_wins": 20,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": true,
+        "selected": "candidate",
+        "reason": "All acceptance gates passed",
+        "timing": {
+          "baseline_median_s": 0.10669308350000001,
+          "candidate_median_s": 0.0256358125,
+          "speedup": 4.161876417999235,
+          "improvement_pct": 75.97237640994788,
+          "paired_wins": 20,
+          "paired_trials": 20,
+          "win_rate": 1.0,
+          "improvement_gate_passed": true,
+          "consistency_gate_passed": true
+        }
+      },
+      "confirmation_required": true
+    },
+    {
+      "candidate": "det-column-blocking",
+      "size": 640,
+      "baseline_ms": 107.1761465,
+      "candidate_ms": 25.0557915,
+      "speedup": 4.277499934496182,
+      "latency_reduction_pct": 76.62185820424136,
+      "paired_wins": 20,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": true,
+        "selected": "candidate",
+        "reason": "All acceptance gates passed",
+        "timing": {
+          "baseline_median_s": 0.1071761465,
+          "candidate_median_s": 0.0250557915,
+          "speedup": 4.277499934496182,
+          "improvement_pct": 76.62185820424136,
+          "paired_wins": 20,
+          "paired_trials": 20,
+          "win_rate": 1.0,
+          "improvement_gate_passed": true,
+          "consistency_gate_passed": true
+        }
+      },
+      "confirmation_required": true
+    },
+    {
+      "candidate": "det-cache-tiling",
+      "size": 640,
+      "baseline_ms": 107.225375,
+      "candidate_ms": 20.8260415,
+      "speedup": 5.1486200582093335,
+      "latency_reduction_pct": 80.5773199674051,
+      "paired_wins": 20,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": true,
+        "selected": "candidate",
+        "reason": "All acceptance gates passed",
+        "timing": {
+          "baseline_median_s": 0.107225375,
+          "candidate_median_s": 0.0208260415,
+          "speedup": 5.1486200582093335,
+          "improvement_pct": 80.5773199674051,
+          "paired_wins": 20,
+          "paired_trials": 20,
+          "win_rate": 1.0,
+          "improvement_gate_passed": true,
+          "consistency_gate_passed": true
+        }
+      },
+      "confirmation_required": true
+    }
+  ]
+}

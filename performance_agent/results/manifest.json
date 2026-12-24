@@ -1,0 +1,70 @@
+{
+  "lassi-matmul/benchmark-results/performance-summary.json": {
+    "bytes": 5331,
+    "sha256": "b65a4070c4d4ea585d0adb5115824023602ce879b5c278b886bb884f659f758d"
+  },
+  "lassi-matmul/benchmark-results/raw-benchmark.json": {
+    "bytes": 27137,
+    "sha256": "1fb78084c1179e188ccf22d3e6fbe8a120f49a4656db32ce4d2d8f7ca5d2093d"
+  },
+  "lassi-matmul/candidate-correctness-report.json": {
+    "bytes": 22450,
+    "sha256": "322379769a41e017a476c1e1308edaa3b3bafa9fbb4fb952c6a427b8e5bc7227"
+  },
+  "lassi-matmul/candidates/generation-report.json": {
+    "bytes": 1670,
+    "sha256": "19dd7878587010e95032d1ab0746f0b36ed08559fa1d9d3e96b5d3cdf70a9b5a"
+  },
+  "lassi-matmul/confirmation-results/confirmation-summary.json": {
+    "bytes": 2214,
+    "sha256": "e95582452301721e145247b0a802c60595f0c53941f39ad0c610d9848f355c78"
+  },
+  "lassi-matmul/confirmation-results/raw-benchmark.json": {
+    "bytes": 9033,
+    "sha256": "c095b16ffd05f6301af97f0272e30cb1d768cfab2242a94b8825828c525f1d80"
+  },
+  "lassi-matmul/reference-correctness-report.json": {
+    "bytes": 6555,
+    "sha256": "2634ee02b76ddb3b0da9e9f7f90bde6337719da63bb01284a5373b55fb70a1f1"
+  },
+  "lassi-matmul/source-review.json": {
+    "bytes": 482,
+    "sha256": "d08b03988cc2014433fc8b69367594d77556a6a53df4bce8fd5c0af597b3fcad"
+  },
+  "lassi-prefix-sum/benchmark-results/performance-summary.json": {
+    "bytes": 5293,
+    "sha256": "8f674256c23a74c30071fb63a4eb8c9a363e6a61286f75422f6a1cd9ba248f65"
+  },
+  "lassi-prefix-sum/benchmark-results/raw-benchmark.json": {
+    "bytes": 24367,
+    "sha256": "a7235b7941a52c234604da079221cd032c77b824abc2d44d85be5f610e3eeabd"
+  },
+  "lassi-prefix-sum/candidate-correctness-report.json": {
+    "bytes": 13471,
+    "sha256": "303cddc6cbfede1718e92d5124dc7f65456be852738efdd05db4bef96e947ba8"
+  },
+  "lassi-prefix-sum/candidates/generation-report.json": {
+    "bytes": 1638,
+    "sha256": "e02725de02fb2caf9f276ff9439effaca724db595681865daf591ef4c063bc25"
+  },
+  "lassi-prefix-sum/reference-correctness-report.json": {
+    "bytes": 6681,
+    "sha256": "2df4b4c30349babb8d2d6062ac52f3b3c74b620a6c8078e1a0db7e079e5e9197"
+  },
+  "lassi-prefix-sum/source-review.json": {
+    "bytes": 425,
+    "sha256": "88e3a391d8c71b83ebfc026ad83455b6625181f677d7b335b9a1865c6faccb34"
+  },
+  "standalone/FINAL_RESEARCH_REPORT.md": {
+    "bytes": 11280,
+    "sha256": "e2d2c023bae969a388362d8abf96f1828e64ce9a0c64924113a5040011b825bd"
+  },
+  "standalone/evidence-manifest.json": {
+    "bytes": 3475,
+    "sha256": "a0829a0e0a16db3361edfa3bb279f11d62f725cedb9c6a8b0d0cdcfbd5e88726"
+  },
+  "standalone/research-summary.json": {
+    "bytes": 12990,
+    "sha256": "1e81c97e92ee662e9bfc75edce15a3e5f10c575561bc354ff358f5f0462328de"
+  }
+}

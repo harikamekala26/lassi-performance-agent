@@ -1,0 +1,70 @@
+{
+  "workload": "matmul_single_core",
+  "suite": "tt-pairs-v0",
+  "architecture": "linux-arm64",
+  "measurement": "end-to-end-program-latency",
+  "confirmation_method": "fresh-container-reversed-order",
+  "total_confirmation_pairs": 40,
+  "all_outputs_independently_verified": true,
+  "all_confirmed": true,
+  "results": [
+    {
+      "candidate": "det-cache-tiling",
+      "size": 640,
+      "initial_speedup": 5.1486200582093335,
+      "confirmation_speedup": 5.080351378837331,
+      "confirmation_baseline_ms": 107.4037085,
+      "confirmation_candidate_ms": 21.141000000000002,
+      "latency_reduction_pct": 80.31632213146533,
+      "paired_wins": 20,
+      "paired_trials": 20,
+      "decision": {
+        "accepted": true,
+        "selected": "candidate",
+        "reason": "All acceptance gates passed",
+        "timing": {
+          "baseline_median_s": 0.1074037085,
+          "candidate_median_s": 0.021141,
+          "speedup": 5.080351378837331,
+          "improvement_pct": 80.31632213146533,
+          "paired_wins": 20,
+          "paired_trials": 20,
+          "win_rate": 1.0,
+          "improvement_gate_passed": true,
+          "consistency_gate_passed": true
+        }
+      },
+      "confirmed": true,
+      "selected": "det-cache-tiling"
+    },
+    {
+      "candidate": "det-cache-tiling",
+      "size": 256,
+      "initial_speedup": 2.483435463337627,
+      "confirmation_speedup": 2.377750528541226,
+      "confirmation_baseline_ms": 7.591563,
+      "confirmation_candidate_ms": 3.19275,
+      "latency_reduction_pct": 57.94344326721651,
+      "paired_wins": 20,
+      "paired_trials": 20,
+      "decision": {
+        "accepted": true,
+        "selected": "candidate",
+        "reason": "All acceptance gates passed",
+        "timing": {
+          "baseline_median_s": 0.007591563,
+          "candidate_median_s": 0.0031927500000000003,
+          "speedup": 2.377750528541226,
+          "improvement_pct": 57.94344326721651,
+          "paired_wins": 20,
+          "paired_trials": 20,
+          "win_rate": 1.0,
+          "improvement_gate_passed": true,
+          "consistency_gate_passed": true
+        }
+      },
+      "confirmed": true,
+      "selected": "det-cache-tiling"
+    }
+  ]
+}

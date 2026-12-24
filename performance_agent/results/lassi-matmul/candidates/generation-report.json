@@ -1,0 +1,56 @@
+[
+  {
+    "candidate": "det-loop-interchange",
+    "origin": "deterministic",
+    "sha256": "3231bbca1b2bb8fcca487b317e22a944c4953a46a0ca04c15df07e93cb81b0d2",
+    "duplicate_of": null,
+    "generation_seconds": 0,
+    "execution_authorized": false,
+    "status": "pending-review"
+  },
+  {
+    "candidate": "det-column-blocking",
+    "origin": "deterministic",
+    "sha256": "deb77d91e1a5890776763e481305be72348ad4ab4aef0bf249ac3728454d4649",
+    "duplicate_of": null,
+    "generation_seconds": 0,
+    "execution_authorized": false,
+    "status": "pending-review"
+  },
+  {
+    "candidate": "det-cache-tiling",
+    "origin": "deterministic",
+    "sha256": "fc6d678818f92e703ca1c0037e9fdf302645def2e3814d5d66ee24c0482be369",
+    "duplicate_of": null,
+    "generation_seconds": 0,
+    "execution_authorized": false,
+    "status": "pending-review"
+  },
+  {
+    "candidate": "llm-1",
+    "origin": "llm",
+    "sha256": "d32601bea333771025340fe5fbd3ee9ae0af803a91a7ec52bc4bf0b3a79866e5",
+    "duplicate_of": null,
+    "generation_seconds": 64.53995254199253,
+    "execution_authorized": false,
+    "status": "pending-review"
+  },
+  {
+    "candidate": "llm-2",
+    "origin": "llm",
+    "sha256": "d32601bea333771025340fe5fbd3ee9ae0af803a91a7ec52bc4bf0b3a79866e5",
+    "duplicate_of": "llm-1",
+    "generation_seconds": 60.66422120798961,
+    "execution_authorized": false,
+    "status": "duplicate"
+  },
+  {
+    "candidate": "llm-3",
+    "origin": "llm",
+    "sha256": "d32601bea333771025340fe5fbd3ee9ae0af803a91a7ec52bc4bf0b3a79866e5",
+    "duplicate_of": "llm-1",
+    "generation_seconds": 61.52622070797952,
+    "execution_authorized": false,
+    "status": "duplicate"
+  }
+]

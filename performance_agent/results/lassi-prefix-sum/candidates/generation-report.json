@@ -1,0 +1,56 @@
+[
+  {
+    "candidate": "det-unroll-4",
+    "origin": "deterministic",
+    "sha256": "2107c6168c1d13df1afdcaa514f9de67e877a72064cc3f30467fd0bfba6795c1",
+    "duplicate": false,
+    "generation_seconds": 0,
+    "execution_authorized": false,
+    "status": "pending-review"
+  },
+  {
+    "candidate": "det-unroll-8",
+    "origin": "deterministic",
+    "sha256": "23e11d0c57d06dc30bd90512264a93a6de92ed8e136c4335c24eb47c6cfcb87b",
+    "duplicate": false,
+    "generation_seconds": 0,
+    "execution_authorized": false,
+    "status": "pending-review"
+  },
+  {
+    "candidate": "det-no-zero-init",
+    "origin": "deterministic",
+    "sha256": "ed481f8348658e048b66ce84ff39f81b3ddd8a5373742fb0a146f9bb6bce72ff",
+    "duplicate": false,
+    "generation_seconds": 0,
+    "execution_authorized": false,
+    "status": "pending-review"
+  },
+  {
+    "candidate": "llm-1",
+    "origin": "llm",
+    "sha256": "21e8bf13a5acaead484e85d1c48df469ab71a5eb2654bb68fb8037498643fea1",
+    "duplicate": false,
+    "generation_seconds": 20.314057874988066,
+    "execution_authorized": false,
+    "status": "pending-review"
+  },
+  {
+    "candidate": "llm-2",
+    "origin": "llm",
+    "sha256": "21e8bf13a5acaead484e85d1c48df469ab71a5eb2654bb68fb8037498643fea1",
+    "duplicate": true,
+    "generation_seconds": 16.577467833005358,
+    "execution_authorized": false,
+    "status": "duplicate"
+  },
+  {
+    "candidate": "llm-3",
+    "origin": "llm",
+    "sha256": "c06e8191c6376bd8bfd5886c2c90c830ef014ce462230f23d756f8212a814e20",
+    "duplicate": true,
+    "generation_seconds": 23.705624083027942,
+    "execution_authorized": false,
+    "status": "duplicate"
+  }
+]

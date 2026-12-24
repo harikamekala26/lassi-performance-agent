@@ -1,0 +1,171 @@
+{
+  "workload": "lassi-prefix-sum",
+  "measurement": "end-to-end-program-latency",
+  "architecture": "linux-arm64",
+  "compiler": "GCC 12.3.0",
+  "total_measured_pairs": 120,
+  "results": [
+    {
+      "candidate": "det-unroll-4",
+      "size": 65536,
+      "baseline_ms": 2.1331245,
+      "candidate_ms": 2.1353125,
+      "speedup": 0.9989753256256402,
+      "latency_reduction_pct": -0.10257254089014456,
+      "paired_wins": 10,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": false,
+        "selected": "baseline",
+        "reason": "Insufficient performance improvement",
+        "timing": {
+          "baseline_median_s": 0.0021331245,
+          "candidate_median_s": 0.0021353125,
+          "speedup": 0.9989753256256402,
+          "improvement_pct": -0.10257254089014456,
+          "paired_wins": 10,
+          "paired_trials": 20,
+          "win_rate": 0.5,
+          "improvement_gate_passed": false,
+          "consistency_gate_passed": false
+        }
+      },
+      "confirmation_required": true
+    },
+    {
+      "candidate": "det-unroll-8",
+      "size": 65536,
+      "baseline_ms": 2.2881460000000002,
+      "candidate_ms": 2.3635835,
+      "speedup": 0.9680834207888149,
+      "latency_reduction_pct": -3.2968831534351484,
+      "paired_wins": 5,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": false,
+        "selected": "baseline",
+        "reason": "Insufficient performance improvement",
+        "timing": {
+          "baseline_median_s": 0.002288146,
+          "candidate_median_s": 0.0023635835,
+          "speedup": 0.9680834207888149,
+          "improvement_pct": -3.2968831534351484,
+          "paired_wins": 5,
+          "paired_trials": 20,
+          "win_rate": 0.25,
+          "improvement_gate_passed": false,
+          "consistency_gate_passed": false
+        }
+      },
+      "confirmation_required": true
+    },
+    {
+      "candidate": "det-no-zero-init",
+      "size": 65536,
+      "baseline_ms": 2.6586875,
+      "candidate_ms": 2.62525,
+      "speedup": 1.012736882201695,
+      "latency_reduction_pct": 1.2576694327558258,
+      "paired_wins": 10,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": false,
+        "selected": "baseline",
+        "reason": "Insufficient performance improvement",
+        "timing": {
+          "baseline_median_s": 0.0026586875,
+          "candidate_median_s": 0.00262525,
+          "speedup": 1.012736882201695,
+          "improvement_pct": 1.2576694327558258,
+          "paired_wins": 10,
+          "paired_trials": 20,
+          "win_rate": 0.5,
+          "improvement_gate_passed": false,
+          "consistency_gate_passed": false
+        }
+      },
+      "confirmation_required": true
+    },
+    {
+      "candidate": "det-unroll-4",
+      "size": 1048576,
+      "baseline_ms": 5.019187499999999,
+      "candidate_ms": 5.1692705,
+      "speedup": 0.9709663094628148,
+      "latency_reduction_pct": -2.9901851644315025,
+      "paired_wins": 11,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": false,
+        "selected": "baseline",
+        "reason": "Insufficient performance improvement",
+        "timing": {
+          "baseline_median_s": 0.005019187499999999,
+          "candidate_median_s": 0.0051692705,
+          "speedup": 0.9709663094628148,
+          "improvement_pct": -2.9901851644315025,
+          "paired_wins": 11,
+          "paired_trials": 20,
+          "win_rate": 0.55,
+          "improvement_gate_passed": false,
+          "consistency_gate_passed": false
+        }
+      },
+      "confirmation_required": true
+    },
+    {
+      "candidate": "det-unroll-8",
+      "size": 1048576,
+      "baseline_ms": 4.7560205,
+      "candidate_ms": 4.711583999999999,
+      "speedup": 1.0094313292514792,
+      "latency_reduction_pct": 0.9343210358323861,
+      "paired_wins": 11,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": false,
+        "selected": "baseline",
+        "reason": "Insufficient performance improvement",
+        "timing": {
+          "baseline_median_s": 0.0047560205,
+          "candidate_median_s": 0.0047115839999999996,
+          "speedup": 1.0094313292514792,
+          "improvement_pct": 0.9343210358323861,
+          "paired_wins": 11,
+          "paired_trials": 20,
+          "win_rate": 0.55,
+          "improvement_gate_passed": false,
+          "consistency_gate_passed": false
+        }
+      },
+      "confirmation_required": true
+    },
+    {
+      "candidate": "det-no-zero-init",
+      "size": 1048576,
+      "baseline_ms": 4.764479000000001,
+      "candidate_ms": 4.843875,
+      "speedup": 0.9836089907357229,
+      "latency_reduction_pct": -1.6664151526326387,
+      "paired_wins": 10,
+      "total_pairs": 20,
+      "decision": {
+        "accepted": false,
+        "selected": "baseline",
+        "reason": "Insufficient performance improvement",
+        "timing": {
+          "baseline_median_s": 0.004764479,
+          "candidate_median_s": 0.004843875,
+          "speedup": 0.9836089907357229,
+          "improvement_pct": -1.6664151526326387,
+          "paired_wins": 10,
+          "paired_trials": 20,
+          "win_rate": 0.5,
+          "improvement_gate_passed": false,
+          "consistency_gate_passed": false
+        }
+      },
+      "confirmation_required": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "approved": {
+    "det-loop-interchange": "3231bbca1b2bb8fcca487b317e22a944c4953a46a0ca04c15df07e93cb81b0d2",
+    "det-column-blocking": "deb77d91e1a5890776763e481305be72348ad4ab4aef0bf249ac3728454d4649",
+    "det-cache-tiling": "fc6d678818f92e703ca1c0037e9fdf302645def2e3814d5d66ee24c0482be369"
+  },
+  "rejected": {
+    "llm-1": "comment-only change",
+    "llm-2": "duplicate of llm-1",
+    "llm-3": "duplicate of llm-1"
+  },
+  "review_method": "source-diff and exact SHA256"
+}

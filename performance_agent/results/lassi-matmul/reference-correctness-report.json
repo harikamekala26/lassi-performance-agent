@@ -1,0 +1,256 @@
+{
+  "suite": "tt-pairs-v0",
+  "workload": "matmul_single_core",
+  "measurement_origin": "actual-docker-execution",
+  "architecture": "linux-arm64",
+  "compiler": "GCC 12.3.0",
+  "compiler_flags": "-O3 -fopenmp -ffp-contract=off",
+  "oracle": "independent-numpy-sequential-fp32",
+  "comparison": "bitwise-bf16",
+  "total_cases": 24,
+  "cases_passed": 24,
+  "elements_checked": 1493367,
+  "passed": true,
+  "records": [
+    {
+      "case": "1x1x1-positive",
+      "m": 1,
+      "k": 1,
+      "n": 1,
+      "pattern": "positive",
+      "elements": 1,
+      "passed": true,
+      "output_sha256": "9a0b3fe4057add97d82d6695887b6001394fc96ce919d8f0d8999141afb71767"
+    },
+    {
+      "case": "1x1x1-signed",
+      "m": 1,
+      "k": 1,
+      "n": 1,
+      "pattern": "signed",
+      "elements": 1,
+      "passed": true,
+      "output_sha256": "6fb66f214ce5f986d91833ba665eed91c255b5d910696adf2268bbecb6fe3342"
+    },
+    {
+      "case": "1x1x1-zeros",
+      "m": 1,
+      "k": 1,
+      "n": 1,
+      "pattern": "zeros",
+      "elements": 1,
+      "passed": true,
+      "output_sha256": "87a2fbf1db2d80583c502bf0ba234ac592ebf2945c6a9f6863288b8d7bbb44c2"
+    },
+    {
+      "case": "7x13x9-positive",
+      "m": 7,
+      "k": 13,
+      "n": 9,
+      "pattern": "positive",
+      "elements": 63,
+      "passed": true,
+      "output_sha256": "ece95a76ecbf77013745017c62b44916147283524babf2ebdd626537c1a69758"
+    },
+    {
+      "case": "7x13x9-signed",
+      "m": 7,
+      "k": 13,
+      "n": 9,
+      "pattern": "signed",
+      "elements": 63,
+      "passed": true,
+      "output_sha256": "365a5f9acb5b383dfeb369e6707630cdbe5025dc41dac72fd582df18bc4b2590"
+    },
+    {
+      "case": "7x13x9-zeros",
+      "m": 7,
+      "k": 13,
+      "n": 9,
+      "pattern": "zeros",
+      "elements": 63,
+      "passed": true,
+      "output_sha256": "5cb8027403c0ad6206aeb57872041276c35de3860b778aa4f35af16f49e4c904"
+    },
+    {
+      "case": "31x33x35-positive",
+      "m": 31,
+      "k": 33,
+      "n": 35,
+      "pattern": "positive",
+      "elements": 1085,
+      "passed": true,
+      "output_sha256": "c11be6b46baba454a8c9bc844ac83f6ea3966fbb0cabe02449582a1d27794a86"
+    },
+    {
+      "case": "31x33x35-signed",
+      "m": 31,
+      "k": 33,
+      "n": 35,
+      "pattern": "signed",
+      "elements": 1085,
+      "passed": true,
+      "output_sha256": "a02a19c534ffec84c13e449139ae9cad6bdbfd328a2328261f69bb3ae129aa11"
+    },
+    {
+      "case": "31x33x35-zeros",
+      "m": 31,
+      "k": 33,
+      "n": 35,
+      "pattern": "zeros",
+      "elements": 1085,
+      "passed": true,
+      "output_sha256": "dc4d5f807957e6a8d8915b37828bf37b47e813281fef078c4d13db013c95ce53"
+    },
+    {
+      "case": "32x32x32-positive",
+      "m": 32,
+      "k": 32,
+      "n": 32,
+      "pattern": "positive",
+      "elements": 1024,
+      "passed": true,
+      "output_sha256": "e296c4907b24073cf6763ad954cfc6e5730034780a74d251a7531d199c53b618"
+    },
+    {
+      "case": "32x32x32-signed",
+      "m": 32,
+      "k": 32,
+      "n": 32,
+      "pattern": "signed",
+      "elements": 1024,
+      "passed": true,
+      "output_sha256": "af2cd8654a28494ee547ae886aa1fc7020f6bca72940d328967f2b960e995674"
+    },
+    {
+      "case": "32x32x32-zeros",
+      "m": 32,
+      "k": 32,
+      "n": 32,
+      "pattern": "zeros",
+      "elements": 1024,
+      "passed": true,
+      "output_sha256": "7b2c26b8fec56ca45a2a4015afcc9e667aac90c1bad45542463a66f73177218d"
+    },
+    {
+      "case": "64x96x64-positive",
+      "m": 64,
+      "k": 96,
+      "n": 64,
+      "pattern": "positive",
+      "elements": 4096,
+      "passed": true,
+      "output_sha256": "0da91a89e5665a0d288a1f1a5c31dea651bc13d963562a9f71177134ba841898"
+    },
+    {
+      "case": "64x96x64-signed",
+      "m": 64,
+      "k": 96,
+      "n": 64,
+      "pattern": "signed",
+      "elements": 4096,
+      "passed": true,
+      "output_sha256": "147ac94c5273e36d12df6b9ab0acda3d1807ffb20ec016684b0dd561cbc56f83"
+    },
+    {
+      "case": "64x96x64-zeros",
+      "m": 64,
+      "k": 96,
+      "n": 64,
+      "pattern": "zeros",
+      "elements": 4096,
+      "passed": true,
+      "output_sha256": "e91c608ea07ca49cb836046f1478a08c41935ba92ef9eb27679cd04296204efa"
+    },
+    {
+      "case": "128x128x128-positive",
+      "m": 128,
+      "k": 128,
+      "n": 128,
+      "pattern": "positive",
+      "elements": 16384,
+      "passed": true,
+      "output_sha256": "16cd021cdc6b6a6f112babaa311494eff897309fc8930155eb960d4817aef425"
+    },
+    {
+      "case": "128x128x128-signed",
+      "m": 128,
+      "k": 128,
+      "n": 128,
+      "pattern": "signed",
+      "elements": 16384,
+      "passed": true,
+      "output_sha256": "5d79e9648a443636267a1dc6fcf9706b0062815960ae53b1b7215d5232785453"
+    },
+    {
+      "case": "128x128x128-zeros",
+      "m": 128,
+      "k": 128,
+      "n": 128,
+      "pattern": "zeros",
+      "elements": 16384,
+      "passed": true,
+      "output_sha256": "ee26f72d16d8d17546485c092ccb34235874188237c60dc1dbc5a56bda8eb374"
+    },
+    {
+      "case": "256x256x256-positive",
+      "m": 256,
+      "k": 256,
+      "n": 256,
+      "pattern": "positive",
+      "elements": 65536,
+      "passed": true,
+      "output_sha256": "42483b92071c5110ee6ed03d3edfaf2185ce94d20a360629134460e52602ef4f"
+    },
+    {
+      "case": "256x256x256-signed",
+      "m": 256,
+      "k": 256,
+      "n": 256,
+      "pattern": "signed",
+      "elements": 65536,
+      "passed": true,
+      "output_sha256": "dd9eecb6cab792d50645e3da20fae23b44980123053ba34c4faaf827b1113ec5"
+    },
+    {
+      "case": "256x256x256-zeros",
+      "m": 256,
+      "k": 256,
+      "n": 256,
+      "pattern": "zeros",
+      "elements": 65536,
+      "passed": true,
+      "output_sha256": "f68efa5728c619c66fcd0d1163e04a54fc2d1d8785cc0bf0d16a9bfcb8bd7998"
+    },
+    {
+      "case": "640x640x640-positive",
+      "m": 640,
+      "k": 640,
+      "n": 640,
+      "pattern": "positive",
+      "elements": 409600,
+      "passed": true,
+      "output_sha256": "7e5762cf71a1f7da13e1357e0bfbf94cc7d073c9dbe0a2335d4b8f2fcf764f51"
+    },
+    {
+      "case": "640x640x640-signed",
+      "m": 640,
+      "k": 640,
+      "n": 640,
+      "pattern": "signed",
+      "elements": 409600,
+      "passed": true,
+      "output_sha256": "c6fd719174ca55f0cb5fa2c219ede9338b59f4f9291dc642fe37bc69c4724842"
+    },
+    {
+      "case": "640x640x640-zeros",
+      "m": 640,
+      "k": 640,
+      "n": 640,
+      "pattern": "zeros",
+      "elements": 409600,
+      "passed": true,
+      "output_sha256": "424f4ce5787e51c9a3ef112d9f6dec9920813066e52fae3d59eefbd13b4087e8"
+    }
+  ]
+}

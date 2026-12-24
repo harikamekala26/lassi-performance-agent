@@ -1,0 +1,962 @@
+[
+  {
+    "path": "prefix_sum/cases/1-alternating/expected.bin",
+    "bytes": 44,
+    "sha256": "619ecc88c7146fc28ae23878f6b3c78e6eaa314d2a20e5b3929f3c30173649b7"
+  },
+  {
+    "path": "prefix_sum/cases/1-alternating/x.bin",
+    "bytes": 44,
+    "sha256": "5d1094118d1aaeda5d0d67457ab663b16ec299180f627eb2056737a43e87da32"
+  },
+  {
+    "path": "prefix_sum/cases/1-cancellation/expected.bin",
+    "bytes": 44,
+    "sha256": "c18a64378f1f3e5ba939ed558392123e0a504e6477cc0a2aa6b387e6b5fa29fa"
+  },
+  {
+    "path": "prefix_sum/cases/1-cancellation/x.bin",
+    "bytes": 44,
+    "sha256": "a91b86e3796ebfb36eb017eaef7af2ad9a8bc6099a7a7f8133ad01ea0e5c604c"
+  },
+  {
+    "path": "prefix_sum/cases/1-random/expected.bin",
+    "bytes": 44,
+    "sha256": "619ecc88c7146fc28ae23878f6b3c78e6eaa314d2a20e5b3929f3c30173649b7"
+  },
+  {
+    "path": "prefix_sum/cases/1-random/x.bin",
+    "bytes": 44,
+    "sha256": "5d1094118d1aaeda5d0d67457ab663b16ec299180f627eb2056737a43e87da32"
+  },
+  {
+    "path": "prefix_sum/cases/1-zeros/expected.bin",
+    "bytes": 44,
+    "sha256": "44f041b7e05454e1676f0d65bb34a38c59b1d4485aa78db2da0f8f75a9e04142"
+  },
+  {
+    "path": "prefix_sum/cases/1-zeros/x.bin",
+    "bytes": 44,
+    "sha256": "275872ee72a665d25550b626705aca995f67308fb690261175bd2caa3d87d9bb"
+  },
+  {
+    "path": "prefix_sum/cases/1024-alternating/expected.bin",
+    "bytes": 4136,
+    "sha256": "80ebc408a173638e6503e6109e019d2939adb55dd053d98e29d694cd7117ab84"
+  },
+  {
+    "path": "prefix_sum/cases/1024-alternating/x.bin",
+    "bytes": 4136,
+    "sha256": "f7ebcf408c7463e6fd460a60ad17626901e47254b7805ffd93c68f09b05495ba"
+  },
+  {
+    "path": "prefix_sum/cases/1024-cancellation/expected.bin",
+    "bytes": 4136,
+    "sha256": "7e38e02fa2b9269c0669199b19a09e4e2a71cec72a08e0c587432aac9ff842c2"
+  },
+  {
+    "path": "prefix_sum/cases/1024-cancellation/x.bin",
+    "bytes": 4136,
+    "sha256": "48cda6c4e693fa95503122d3a90399de2c541f6348c541587b824c89a12a84f1"
+  },
+  {
+    "path": "prefix_sum/cases/1024-random/expected.bin",
+    "bytes": 4136,
+    "sha256": "4335a087b8c18661a1c627b68a40618c73afc60c06497c970b441b5431dd0838"
+  },
+  {
+    "path": "prefix_sum/cases/1024-random/x.bin",
+    "bytes": 4136,
+    "sha256": "4849ce594a79b75a3c24491c6d2efa2943c03d58e96aa2c5b61067ee4182469c"
+  },
+  {
+    "path": "prefix_sum/cases/1024-zeros/expected.bin",
+    "bytes": 4136,
+    "sha256": "fca5f43571949ddf7ffc1c460300f0330122082225f1b73b59e6ac6241ce580c"
+  },
+  {
+    "path": "prefix_sum/cases/1024-zeros/x.bin",
+    "bytes": 4136,
+    "sha256": "872e734b864a360019f8d6a63c6ffe5d8e1f888435e40fb4fbba0aeffeb31390"
+  },
+  {
+    "path": "prefix_sum/cases/1048576-alternating/expected.bin",
+    "bytes": 4194344,
+    "sha256": "65c710c544789104f5dd91470562f80c033e910d48084d355504e4112eb5e325"
+  },
+  {
+    "path": "prefix_sum/cases/1048576-alternating/x.bin",
+    "bytes": 4194344,
+    "sha256": "162703869c46e7c67fb505e6e1358484dd80314d480ef5dfcb5726fdc71e7193"
+  },
+  {
+    "path": "prefix_sum/cases/1048576-cancellation/expected.bin",
+    "bytes": 4194344,
+    "sha256": "4db124debbc27ac816d31850391b83946816570fa2fd6ff0a35ec89f25a22265"
+  },
+  {
+    "path": "prefix_sum/cases/1048576-cancellation/x.bin",
+    "bytes": 4194344,
+    "sha256": "382bd05ae1b9091de434f3b1b09e42625793635a35d2f6760c2077e77f0894b4"
+  },
+  {
+    "path": "prefix_sum/cases/1048576-random/expected.bin",
+    "bytes": 4194344,
+    "sha256": "e9d2dc4f41f4e1141174f615fdc1b4690e268ff7445ec6a4e639b1d16e5e2366"
+  },
+  {
+    "path": "prefix_sum/cases/1048576-random/x.bin",
+    "bytes": 4194344,
+    "sha256": "03003860b060d56c2228adfc4ff7628b71c3683c6f476eb6f9ecef38049319da"
+  },
+  {
+    "path": "prefix_sum/cases/1048576-zeros/expected.bin",
+    "bytes": 4194344,
+    "sha256": "2b9e140d8d711b7c2ae53ab00757941eaa645aef9540d4c5a3d40bdc8dc92811"
+  },
+  {
+    "path": "prefix_sum/cases/1048576-zeros/x.bin",
+    "bytes": 4194344,
+    "sha256": "355bda75a913d80b6c85f72d08eac454b85e418f1576159ed77d9282cb33a66c"
+  },
+  {
+    "path": "prefix_sum/cases/64-alternating/expected.bin",
+    "bytes": 296,
+    "sha256": "09b62df4f2583aaded69b111dba7f006886219d8676f369309bad47d5b2d5e4d"
+  },
+  {
+    "path": "prefix_sum/cases/64-alternating/x.bin",
+    "bytes": 296,
+    "sha256": "ae2fae5a10d91e7ea7b6305b934c3450ca57ac407671c1363fd1e6783017d52c"
+  },
+  {
+    "path": "prefix_sum/cases/64-cancellation/expected.bin",
+    "bytes": 296,
+    "sha256": "dbda2f36805924d53454d8f14460bcc64c1f5c19b08047c7b9db1b564d420e1e"
+  },
+  {
+    "path": "prefix_sum/cases/64-cancellation/x.bin",
+    "bytes": 296,
+    "sha256": "9fea23e3509fdbf9b1519524b12c62b3049067a7949996a8b49741dc04db3d67"
+  },
+  {
+    "path": "prefix_sum/cases/64-random/expected.bin",
+    "bytes": 296,
+    "sha256": "928be0c5f372f5f2fd46a6afcc206824927767fd0911cd2d84f2a8d0df1293d7"
+  },
+  {
+    "path": "prefix_sum/cases/64-random/x.bin",
+    "bytes": 296,
+    "sha256": "8366875a215c1ebadc7e09b5a6729271ac24b6283d7fe1a83c0ef36c3a9ed2c5"
+  },
+  {
+    "path": "prefix_sum/cases/64-zeros/expected.bin",
+    "bytes": 296,
+    "sha256": "5ddb5520fae1a1a60d8856a6bbdda67e48f41cb6815f78c3f2e1ffc8bacf0b2a"
+  },
+  {
+    "path": "prefix_sum/cases/64-zeros/x.bin",
+    "bytes": 296,
+    "sha256": "0f8c0b78e4189cd252c4640e5ea09767dc37f10a8cb2ba3f2bcee520d83277a4"
+  },
+  {
+    "path": "prefix_sum/cases/65536-alternating/expected.bin",
+    "bytes": 262184,
+    "sha256": "72cc16aaa79ac2231d50bc8ecda535df2937cc84733b301bc341e8c255743070"
+  },
+  {
+    "path": "prefix_sum/cases/65536-alternating/x.bin",
+    "bytes": 262184,
+    "sha256": "1765b5ea3d40d5cfa72d0eae910fa2a8008215693f4a60f24a0bea1a68729ef0"
+  },
+  {
+    "path": "prefix_sum/cases/65536-cancellation/expected.bin",
+    "bytes": 262184,
+    "sha256": "c17be97e2b87d71609cabf95a5c0da8b3c9fa1ed8848aab113747ff389b5c843"
+  },
+  {
+    "path": "prefix_sum/cases/65536-cancellation/x.bin",
+    "bytes": 262184,
+    "sha256": "0eda5116059794a38a526931671e9727a58aeb1e6333de6f78e2bf68aea5383b"
+  },
+  {
+    "path": "prefix_sum/cases/65536-random/expected.bin",
+    "bytes": 262184,
+    "sha256": "1c70344ff41842fd690a1e4246289e1eb89436fc1a52fdd222b7e54d3559a9ae"
+  },
+  {
+    "path": "prefix_sum/cases/65536-random/x.bin",
+    "bytes": 262184,
+    "sha256": "fb66ea09fe5c733606c363d54d961a53e1289acd4f7f58c6103307712fbd1aa0"
+  },
+  {
+    "path": "prefix_sum/cases/65536-zeros/expected.bin",
+    "bytes": 262184,
+    "sha256": "e853f287188f2247f91cf868409b706238ce9f6554f13a490170e20f23b9cbde"
+  },
+  {
+    "path": "prefix_sum/cases/65536-zeros/x.bin",
+    "bytes": 262184,
+    "sha256": "3d27f48f899673fe18bcbbd9d39c6751544d3e45304bd0d017cf55c22071b730"
+  },
+  {
+    "path": "prefix_sum/cases/7-alternating/expected.bin",
+    "bytes": 68,
+    "sha256": "9ce420f5726c5d95b1b3a9c93e7e3be3b242cab8840cbbff8e0bd0c32bef34d8"
+  },
+  {
+    "path": "prefix_sum/cases/7-alternating/x.bin",
+    "bytes": 68,
+    "sha256": "578111ef748012c03e0b9eee9316cab4313fda02433625f4805e39c4967118c6"
+  },
+  {
+    "path": "prefix_sum/cases/7-cancellation/expected.bin",
+    "bytes": 68,
+    "sha256": "c321eb12ce9adcbf58d3d278b1d33c6e6ad9f18086d890352780ccb2214e0efd"
+  },
+  {
+    "path": "prefix_sum/cases/7-cancellation/x.bin",
+    "bytes": 68,
+    "sha256": "da568df9c7189491667f0cc6d7f69e9270348169e8ae6fd4e6aa705c46d1ed98"
+  },
+  {
+    "path": "prefix_sum/cases/7-random/expected.bin",
+    "bytes": 68,
+    "sha256": "742ec0cc73d07b83ec0b5eb25aa909e3102561e02b8c297455bdc4158368fa11"
+  },
+  {
+    "path": "prefix_sum/cases/7-random/x.bin",
+    "bytes": 68,
+    "sha256": "14d16279eac4486dbe90b09b8b52fe45fe05839010f19009befbb8b78c71ed9a"
+  },
+  {
+    "path": "prefix_sum/cases/7-zeros/expected.bin",
+    "bytes": 68,
+    "sha256": "a1623a6930909747320c03e610d1307100787b114b84d32526b601300a28a79f"
+  },
+  {
+    "path": "prefix_sum/cases/7-zeros/x.bin",
+    "bytes": 68,
+    "sha256": "c8899ab11838af911ccf49c77d450e2183abd089739b7b9139c54d9c594a408b"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1-alternating.bin",
+    "bytes": 44,
+    "sha256": "5d1094118d1aaeda5d0d67457ab663b16ec299180f627eb2056737a43e87da32"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1-cancellation.bin",
+    "bytes": 44,
+    "sha256": "a91b86e3796ebfb36eb017eaef7af2ad9a8bc6099a7a7f8133ad01ea0e5c604c"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1-random.bin",
+    "bytes": 44,
+    "sha256": "5d1094118d1aaeda5d0d67457ab663b16ec299180f627eb2056737a43e87da32"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1-zeros.bin",
+    "bytes": 44,
+    "sha256": "275872ee72a665d25550b626705aca995f67308fb690261175bd2caa3d87d9bb"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1024-alternating.bin",
+    "bytes": 4136,
+    "sha256": "f7ebcf408c7463e6fd460a60ad17626901e47254b7805ffd93c68f09b05495ba"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1024-cancellation.bin",
+    "bytes": 4136,
+    "sha256": "48cda6c4e693fa95503122d3a90399de2c541f6348c541587b824c89a12a84f1"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1024-random.bin",
+    "bytes": 4136,
+    "sha256": "4849ce594a79b75a3c24491c6d2efa2943c03d58e96aa2c5b61067ee4182469c"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1024-zeros.bin",
+    "bytes": 4136,
+    "sha256": "872e734b864a360019f8d6a63c6ffe5d8e1f888435e40fb4fbba0aeffeb31390"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1048576-alternating.bin",
+    "bytes": 4194344,
+    "sha256": "162703869c46e7c67fb505e6e1358484dd80314d480ef5dfcb5726fdc71e7193"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1048576-cancellation.bin",
+    "bytes": 4194344,
+    "sha256": "382bd05ae1b9091de434f3b1b09e42625793635a35d2f6760c2077e77f0894b4"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1048576-random.bin",
+    "bytes": 4194344,
+    "sha256": "03003860b060d56c2228adfc4ff7628b71c3683c6f476eb6f9ecef38049319da"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/1048576-zeros.bin",
+    "bytes": 4194344,
+    "sha256": "355bda75a913d80b6c85f72d08eac454b85e418f1576159ed77d9282cb33a66c"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/64-alternating.bin",
+    "bytes": 296,
+    "sha256": "ae2fae5a10d91e7ea7b6305b934c3450ca57ac407671c1363fd1e6783017d52c"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/64-cancellation.bin",
+    "bytes": 296,
+    "sha256": "9fea23e3509fdbf9b1519524b12c62b3049067a7949996a8b49741dc04db3d67"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/64-random.bin",
+    "bytes": 296,
+    "sha256": "8366875a215c1ebadc7e09b5a6729271ac24b6283d7fe1a83c0ef36c3a9ed2c5"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/64-zeros.bin",
+    "bytes": 296,
+    "sha256": "0f8c0b78e4189cd252c4640e5ea09767dc37f10a8cb2ba3f2bcee520d83277a4"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/65536-alternating.bin",
+    "bytes": 262184,
+    "sha256": "1765b5ea3d40d5cfa72d0eae910fa2a8008215693f4a60f24a0bea1a68729ef0"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/65536-cancellation.bin",
+    "bytes": 262184,
+    "sha256": "0eda5116059794a38a526931671e9727a58aeb1e6333de6f78e2bf68aea5383b"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/65536-random.bin",
+    "bytes": 262184,
+    "sha256": "fb66ea09fe5c733606c363d54d961a53e1289acd4f7f58c6103307712fbd1aa0"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/65536-zeros.bin",
+    "bytes": 262184,
+    "sha256": "3d27f48f899673fe18bcbbd9d39c6751544d3e45304bd0d017cf55c22071b730"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/7-alternating.bin",
+    "bytes": 68,
+    "sha256": "578111ef748012c03e0b9eee9316cab4313fda02433625f4805e39c4967118c6"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/7-cancellation.bin",
+    "bytes": 68,
+    "sha256": "da568df9c7189491667f0cc6d7f69e9270348169e8ae6fd4e6aa705c46d1ed98"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/7-random.bin",
+    "bytes": 68,
+    "sha256": "14d16279eac4486dbe90b09b8b52fe45fe05839010f19009befbb8b78c71ed9a"
+  },
+  {
+    "path": "prefix_sum/evaluation-inputs/7-zeros.bin",
+    "bytes": 68,
+    "sha256": "c8899ab11838af911ccf49c77d450e2183abd089739b7b9139c54d9c594a408b"
+  },
+  {
+    "path": "matmul/cases/128x128x128-positive/a.bin",
+    "bytes": 32816,
+    "sha256": "05a5a0bc546a069d52eeb0d2e1e0421136c032c2a3b1dfb04e06a6e006765928"
+  },
+  {
+    "path": "matmul/cases/128x128x128-positive/b.bin",
+    "bytes": 32816,
+    "sha256": "f275141034f6cbd662c9a8e280e3928fd8104e5af268b9fd454c8464072f4f78"
+  },
+  {
+    "path": "matmul/cases/128x128x128-positive/expected.bin",
+    "bytes": 32816,
+    "sha256": "16cd021cdc6b6a6f112babaa311494eff897309fc8930155eb960d4817aef425"
+  },
+  {
+    "path": "matmul/cases/128x128x128-signed/a.bin",
+    "bytes": 32816,
+    "sha256": "60a20cf98ee56d358360649a6a6d0226191fc56af2ae66d5bb11f9935ede270b"
+  },
+  {
+    "path": "matmul/cases/128x128x128-signed/b.bin",
+    "bytes": 32816,
+    "sha256": "f7862b0b93ae8cac33f182715188da42ec5516a9fe185058a68bb3bb96d31619"
+  },
+  {
+    "path": "matmul/cases/128x128x128-signed/expected.bin",
+    "bytes": 32816,
+    "sha256": "5d79e9648a443636267a1dc6fcf9706b0062815960ae53b1b7215d5232785453"
+  },
+  {
+    "path": "matmul/cases/128x128x128-zeros/a.bin",
+    "bytes": 32816,
+    "sha256": "a9f7e904b4728a4ed2b7e96cc51cd13ebbe920f576916e01b85df188127619d9"
+  },
+  {
+    "path": "matmul/cases/128x128x128-zeros/b.bin",
+    "bytes": 32816,
+    "sha256": "9506ddea1de0716391d2a102275e5aa42ddad7be3f0b07ecb707af65a3b29f97"
+  },
+  {
+    "path": "matmul/cases/128x128x128-zeros/expected.bin",
+    "bytes": 32816,
+    "sha256": "ee26f72d16d8d17546485c092ccb34235874188237c60dc1dbc5a56bda8eb374"
+  },
+  {
+    "path": "matmul/cases/1x1x1-positive/a.bin",
+    "bytes": 50,
+    "sha256": "8a294e5db35f5cfb1c01733fcf90c73e6aaac296b923e31898ee833516fc1d7a"
+  },
+  {
+    "path": "matmul/cases/1x1x1-positive/b.bin",
+    "bytes": 50,
+    "sha256": "9ea340ba41b254b74f4ad4fa9eb9b827a49b4c706d8fbeac74f99e85dc6d4957"
+  },
+  {
+    "path": "matmul/cases/1x1x1-positive/expected.bin",
+    "bytes": 50,
+    "sha256": "9a0b3fe4057add97d82d6695887b6001394fc96ce919d8f0d8999141afb71767"
+  },
+  {
+    "path": "matmul/cases/1x1x1-signed/a.bin",
+    "bytes": 50,
+    "sha256": "cb28501f72218372ab93d571950849c9ce65c685e5c6c9c289adea664ff75bf2"
+  },
+  {
+    "path": "matmul/cases/1x1x1-signed/b.bin",
+    "bytes": 50,
+    "sha256": "cd2dd16cf528e3df575f8abe4463a9acb24948c88d9ce3b0fe71bec8b75877fc"
+  },
+  {
+    "path": "matmul/cases/1x1x1-signed/expected.bin",
+    "bytes": 50,
+    "sha256": "6fb66f214ce5f986d91833ba665eed91c255b5d910696adf2268bbecb6fe3342"
+  },
+  {
+    "path": "matmul/cases/1x1x1-zeros/a.bin",
+    "bytes": 50,
+    "sha256": "c9540940006244bd765e0fa7ed294bfc600d2f3ad52bbd90811b301b03f5600d"
+  },
+  {
+    "path": "matmul/cases/1x1x1-zeros/b.bin",
+    "bytes": 50,
+    "sha256": "7da0aa2c881d29281e8dfd1668aeefacba7b0a15417cad00f7edf2ef79d14cdd"
+  },
+  {
+    "path": "matmul/cases/1x1x1-zeros/expected.bin",
+    "bytes": 50,
+    "sha256": "87a2fbf1db2d80583c502bf0ba234ac592ebf2945c6a9f6863288b8d7bbb44c2"
+  },
+  {
+    "path": "matmul/cases/256x256x256-positive/a.bin",
+    "bytes": 131120,
+    "sha256": "44a06f41ac2e4a49a851efcce0f8955dd060208a1ddeda0b1bc0d0effa10c5f8"
+  },
+  {
+    "path": "matmul/cases/256x256x256-positive/b.bin",
+    "bytes": 131120,
+    "sha256": "2b953bf7ede3db67851f165cd052e1519cb4087a80e91aaf890bc9677e0579ca"
+  },
+  {
+    "path": "matmul/cases/256x256x256-positive/expected.bin",
+    "bytes": 131120,
+    "sha256": "42483b92071c5110ee6ed03d3edfaf2185ce94d20a360629134460e52602ef4f"
+  },
+  {
+    "path": "matmul/cases/256x256x256-signed/a.bin",
+    "bytes": 131120,
+    "sha256": "ee3182a8277c9db6223ab8c9ec6df0de1f5a2f09f0e713f5c9d0128c60a7da6a"
+  },
+  {
+    "path": "matmul/cases/256x256x256-signed/b.bin",
+    "bytes": 131120,
+    "sha256": "4155da270f2951856eff04bbc7a588621b4690818ecb5baa9f23a39b9cfa0c58"
+  },
+  {
+    "path": "matmul/cases/256x256x256-signed/expected.bin",
+    "bytes": 131120,
+    "sha256": "dd9eecb6cab792d50645e3da20fae23b44980123053ba34c4faaf827b1113ec5"
+  },
+  {
+    "path": "matmul/cases/256x256x256-zeros/a.bin",
+    "bytes": 131120,
+    "sha256": "d0a90ec7792f6338f203c2ff250d188f13c79ee36e8da95c83ae4ae46028ffe3"
+  },
+  {
+    "path": "matmul/cases/256x256x256-zeros/b.bin",
+    "bytes": 131120,
+    "sha256": "d96190aa08dc4bd278fec9f5c242726d4150ba183e1fca299dcf87c824532487"
+  },
+  {
+    "path": "matmul/cases/256x256x256-zeros/expected.bin",
+    "bytes": 131120,
+    "sha256": "f68efa5728c619c66fcd0d1163e04a54fc2d1d8785cc0bf0d16a9bfcb8bd7998"
+  },
+  {
+    "path": "matmul/cases/31x33x35-positive/a.bin",
+    "bytes": 2094,
+    "sha256": "3facf6d7f179bfb12036fc656271f6f04d9b2318ac3670036661f446b8ef3002"
+  },
+  {
+    "path": "matmul/cases/31x33x35-positive/b.bin",
+    "bytes": 2358,
+    "sha256": "0b6f9ea853702c72876151a43175836e63c6c65fee5069815977421b61b6a786"
+  },
+  {
+    "path": "matmul/cases/31x33x35-positive/expected.bin",
+    "bytes": 2218,
+    "sha256": "c11be6b46baba454a8c9bc844ac83f6ea3966fbb0cabe02449582a1d27794a86"
+  },
+  {
+    "path": "matmul/cases/31x33x35-signed/a.bin",
+    "bytes": 2094,
+    "sha256": "d509376e2d67087e23b0d08211e504ea632ad0bf67b2913ba71773069c169f4a"
+  },
+  {
+    "path": "matmul/cases/31x33x35-signed/b.bin",
+    "bytes": 2358,
+    "sha256": "3b2473868ff24ee841c70bb6a34f750941042ce15163c864c2fbf17f55808bbc"
+  },
+  {
+    "path": "matmul/cases/31x33x35-signed/expected.bin",
+    "bytes": 2218,
+    "sha256": "a02a19c534ffec84c13e449139ae9cad6bdbfd328a2328261f69bb3ae129aa11"
+  },
+  {
+    "path": "matmul/cases/31x33x35-zeros/a.bin",
+    "bytes": 2094,
+    "sha256": "48fe916e9a82c75aa4fa353f73f183da3bd2683620587eadae4dd32d97d9e05f"
+  },
+  {
+    "path": "matmul/cases/31x33x35-zeros/b.bin",
+    "bytes": 2358,
+    "sha256": "1fd92d341cbf5b6c4b14ecdafdfe0ad687f586cbc74849e8ecda0a7e32d7e1bd"
+  },
+  {
+    "path": "matmul/cases/31x33x35-zeros/expected.bin",
+    "bytes": 2218,
+    "sha256": "dc4d5f807957e6a8d8915b37828bf37b47e813281fef078c4d13db013c95ce53"
+  },
+  {
+    "path": "matmul/cases/32x32x32-positive/a.bin",
+    "bytes": 2096,
+    "sha256": "6d0128e27b7d965a95892b6979e7785f3b0ec65b662a71d43dae9b165e43a894"
+  },
+  {
+    "path": "matmul/cases/32x32x32-positive/b.bin",
+    "bytes": 2096,
+    "sha256": "3afbb06cb6e2cf76901953914d39c96bd5cfded329a97457e6c777ae54a529ad"
+  },
+  {
+    "path": "matmul/cases/32x32x32-positive/expected.bin",
+    "bytes": 2096,
+    "sha256": "e296c4907b24073cf6763ad954cfc6e5730034780a74d251a7531d199c53b618"
+  },
+  {
+    "path": "matmul/cases/32x32x32-signed/a.bin",
+    "bytes": 2096,
+    "sha256": "95db799288f5f5209b9f42f6a7d160038cf736d832bfb0800be5c17d75cc7f40"
+  },
+  {
+    "path": "matmul/cases/32x32x32-signed/b.bin",
+    "bytes": 2096,
+    "sha256": "001642c8197ef556e75ff2be8914119015048401962b686380747c4ee0f9a252"
+  },
+  {
+    "path": "matmul/cases/32x32x32-signed/expected.bin",
+    "bytes": 2096,
+    "sha256": "af2cd8654a28494ee547ae886aa1fc7020f6bca72940d328967f2b960e995674"
+  },
+  {
+    "path": "matmul/cases/32x32x32-zeros/a.bin",
+    "bytes": 2096,
+    "sha256": "9c1ffb6b243d62a2f64ee1ba717490b5d561cb9ccf8ea033baed9763e49c5f4a"
+  },
+  {
+    "path": "matmul/cases/32x32x32-zeros/b.bin",
+    "bytes": 2096,
+    "sha256": "58da7249b59a812dcdc655c8df806206f8cfedb334db61b91a91550ab2a8c29e"
+  },
+  {
+    "path": "matmul/cases/32x32x32-zeros/expected.bin",
+    "bytes": 2096,
+    "sha256": "7b2c26b8fec56ca45a2a4015afcc9e667aac90c1bad45542463a66f73177218d"
+  },
+  {
+    "path": "matmul/cases/640x640x640-positive/a.bin",
+    "bytes": 819248,
+    "sha256": "895973add1229e266f684182a614963269fad6a921e7c499052f13c4f89ae8ca"
+  },
+  {
+    "path": "matmul/cases/640x640x640-positive/b.bin",
+    "bytes": 819248,
+    "sha256": "9b549b43dd9f326a6b696981082721d78badfc4db86bb2df6e3831a704eeb92c"
+  },
+  {
+    "path": "matmul/cases/640x640x640-positive/expected.bin",
+    "bytes": 819248,
+    "sha256": "7e5762cf71a1f7da13e1357e0bfbf94cc7d073c9dbe0a2335d4b8f2fcf764f51"
+  },
+  {
+    "path": "matmul/cases/640x640x640-signed/a.bin",
+    "bytes": 819248,
+    "sha256": "3d0c7aecdeac8accace4bf774f8fa98222d719001646eaa4947280118e6e261e"
+  },
+  {
+    "path": "matmul/cases/640x640x640-signed/b.bin",
+    "bytes": 819248,
+    "sha256": "a03324928bb37ddbc7621a6a10828ac59c4f16a68516f21c1356c27607a81f6a"
+  },
+  {
+    "path": "matmul/cases/640x640x640-signed/expected.bin",
+    "bytes": 819248,
+    "sha256": "c6fd719174ca55f0cb5fa2c219ede9338b59f4f9291dc642fe37bc69c4724842"
+  },
+  {
+    "path": "matmul/cases/640x640x640-zeros/a.bin",
+    "bytes": 819248,
+    "sha256": "2ccfd379724741ce9343d9d36ca2a443821a87f8cd4c7f0acf4024023f5f22aa"
+  },
+  {
+    "path": "matmul/cases/640x640x640-zeros/b.bin",
+    "bytes": 819248,
+    "sha256": "c8a6192cc434e7f8d2100274a79af5943d262789de816568739524e57491e420"
+  },
+  {
+    "path": "matmul/cases/640x640x640-zeros/expected.bin",
+    "bytes": 819248,
+    "sha256": "424f4ce5787e51c9a3ef112d9f6dec9920813066e52fae3d59eefbd13b4087e8"
+  },
+  {
+    "path": "matmul/cases/64x96x64-positive/a.bin",
+    "bytes": 12336,
+    "sha256": "f855044e2eae4d2efc662f93e3f119873b37ba71f70369f6b7a9e3c3f0309c5e"
+  },
+  {
+    "path": "matmul/cases/64x96x64-positive/b.bin",
+    "bytes": 12336,
+    "sha256": "0910c4064adabdf2cabdfb3b2c2a0ef92299b32660d0c228ca2fa8f138ccb386"
+  },
+  {
+    "path": "matmul/cases/64x96x64-positive/expected.bin",
+    "bytes": 8240,
+    "sha256": "0da91a89e5665a0d288a1f1a5c31dea651bc13d963562a9f71177134ba841898"
+  },
+  {
+    "path": "matmul/cases/64x96x64-signed/a.bin",
+    "bytes": 12336,
+    "sha256": "e1fc50d7d1b3c29ebc37ae509e4332285c2550a7c35d6e90363232cb4f3544ff"
+  },
+  {
+    "path": "matmul/cases/64x96x64-signed/b.bin",
+    "bytes": 12336,
+    "sha256": "d08928fd3a91bc378202ff7b7a0c1e21721c253d1f2be1abe87827d04e6a1491"
+  },
+  {
+    "path": "matmul/cases/64x96x64-signed/expected.bin",
+    "bytes": 8240,
+    "sha256": "147ac94c5273e36d12df6b9ab0acda3d1807ffb20ec016684b0dd561cbc56f83"
+  },
+  {
+    "path": "matmul/cases/64x96x64-zeros/a.bin",
+    "bytes": 12336,
+    "sha256": "cad4ee4f15ec1f9b923ac6092e42fb4ebbac267ff3b6a491622ded1e7e343272"
+  },
+  {
+    "path": "matmul/cases/64x96x64-zeros/b.bin",
+    "bytes": 12336,
+    "sha256": "a66ec132b6b888c789ec8f02d8ba47c4b410ca0ec52a31adf1c26696578e3c53"
+  },
+  {
+    "path": "matmul/cases/64x96x64-zeros/expected.bin",
+    "bytes": 8240,
+    "sha256": "e91c608ea07ca49cb836046f1478a08c41935ba92ef9eb27679cd04296204efa"
+  },
+  {
+    "path": "matmul/cases/7x13x9-positive/a.bin",
+    "bytes": 230,
+    "sha256": "185bfa629e3d46630930586c0d75e00ac8d2e60dc562d41a886eddf3eb88ad28"
+  },
+  {
+    "path": "matmul/cases/7x13x9-positive/b.bin",
+    "bytes": 282,
+    "sha256": "d40ac8efb962fb399d0ac07d4a72b271aa6c4284db9bb55d37dd8c58155c5708"
+  },
+  {
+    "path": "matmul/cases/7x13x9-positive/expected.bin",
+    "bytes": 174,
+    "sha256": "ece95a76ecbf77013745017c62b44916147283524babf2ebdd626537c1a69758"
+  },
+  {
+    "path": "matmul/cases/7x13x9-signed/a.bin",
+    "bytes": 230,
+    "sha256": "14802a60c936c93e4fd9fc595f952459868a1624569dc04164e49e2e6d6074a9"
+  },
+  {
+    "path": "matmul/cases/7x13x9-signed/b.bin",
+    "bytes": 282,
+    "sha256": "6d4fdd2cfab76b0030d516ee5e38ec2f73740b0db2ff7e1a4599223ff4f93b29"
+  },
+  {
+    "path": "matmul/cases/7x13x9-signed/expected.bin",
+    "bytes": 174,
+    "sha256": "365a5f9acb5b383dfeb369e6707630cdbe5025dc41dac72fd582df18bc4b2590"
+  },
+  {
+    "path": "matmul/cases/7x13x9-zeros/a.bin",
+    "bytes": 230,
+    "sha256": "d7d713ef2e9cfe19860fd6fa28666459053e71475977ced7ffd183b21e9c4c66"
+  },
+  {
+    "path": "matmul/cases/7x13x9-zeros/b.bin",
+    "bytes": 282,
+    "sha256": "93db80976595d05a6dfc4e34564b0c25305bd2559bb4afb9b94e2b49603b9857"
+  },
+  {
+    "path": "matmul/cases/7x13x9-zeros/expected.bin",
+    "bytes": 174,
+    "sha256": "5cb8027403c0ad6206aeb57872041276c35de3860b778aa4f35af16f49e4c904"
+  },
+  {
+    "path": "matmul/inputs/128x128x128-positive/a.bin",
+    "bytes": 32816,
+    "sha256": "05a5a0bc546a069d52eeb0d2e1e0421136c032c2a3b1dfb04e06a6e006765928"
+  },
+  {
+    "path": "matmul/inputs/128x128x128-positive/b.bin",
+    "bytes": 32816,
+    "sha256": "f275141034f6cbd662c9a8e280e3928fd8104e5af268b9fd454c8464072f4f78"
+  },
+  {
+    "path": "matmul/inputs/128x128x128-signed/a.bin",
+    "bytes": 32816,
+    "sha256": "60a20cf98ee56d358360649a6a6d0226191fc56af2ae66d5bb11f9935ede270b"
+  },
+  {
+    "path": "matmul/inputs/128x128x128-signed/b.bin",
+    "bytes": 32816,
+    "sha256": "f7862b0b93ae8cac33f182715188da42ec5516a9fe185058a68bb3bb96d31619"
+  },
+  {
+    "path": "matmul/inputs/128x128x128-zeros/a.bin",
+    "bytes": 32816,
+    "sha256": "a9f7e904b4728a4ed2b7e96cc51cd13ebbe920f576916e01b85df188127619d9"
+  },
+  {
+    "path": "matmul/inputs/128x128x128-zeros/b.bin",
+    "bytes": 32816,
+    "sha256": "9506ddea1de0716391d2a102275e5aa42ddad7be3f0b07ecb707af65a3b29f97"
+  },
+  {
+    "path": "matmul/inputs/1x1x1-positive/a.bin",
+    "bytes": 50,
+    "sha256": "8a294e5db35f5cfb1c01733fcf90c73e6aaac296b923e31898ee833516fc1d7a"
+  },
+  {
+    "path": "matmul/inputs/1x1x1-positive/b.bin",
+    "bytes": 50,
+    "sha256": "9ea340ba41b254b74f4ad4fa9eb9b827a49b4c706d8fbeac74f99e85dc6d4957"
+  },
+  {
+    "path": "matmul/inputs/1x1x1-signed/a.bin",
+    "bytes": 50,
+    "sha256": "cb28501f72218372ab93d571950849c9ce65c685e5c6c9c289adea664ff75bf2"
+  },
+  {
+    "path": "matmul/inputs/1x1x1-signed/b.bin",
+    "bytes": 50,
+    "sha256": "cd2dd16cf528e3df575f8abe4463a9acb24948c88d9ce3b0fe71bec8b75877fc"
+  },
+  {
+    "path": "matmul/inputs/1x1x1-zeros/a.bin",
+    "bytes": 50,
+    "sha256": "c9540940006244bd765e0fa7ed294bfc600d2f3ad52bbd90811b301b03f5600d"
+  },
+  {
+    "path": "matmul/inputs/1x1x1-zeros/b.bin",
+    "bytes": 50,
+    "sha256": "7da0aa2c881d29281e8dfd1668aeefacba7b0a15417cad00f7edf2ef79d14cdd"
+  },
+  {
+    "path": "matmul/inputs/256x256x256-positive/a.bin",
+    "bytes": 131120,
+    "sha256": "44a06f41ac2e4a49a851efcce0f8955dd060208a1ddeda0b1bc0d0effa10c5f8"
+  },
+  {
+    "path": "matmul/inputs/256x256x256-positive/b.bin",
+    "bytes": 131120,
+    "sha256": "2b953bf7ede3db67851f165cd052e1519cb4087a80e91aaf890bc9677e0579ca"
+  },
+  {
+    "path": "matmul/inputs/256x256x256-signed/a.bin",
+    "bytes": 131120,
+    "sha256": "ee3182a8277c9db6223ab8c9ec6df0de1f5a2f09f0e713f5c9d0128c60a7da6a"
+  },
+  {
+    "path": "matmul/inputs/256x256x256-signed/b.bin",
+    "bytes": 131120,
+    "sha256": "4155da270f2951856eff04bbc7a588621b4690818ecb5baa9f23a39b9cfa0c58"
+  },
+  {
+    "path": "matmul/inputs/256x256x256-zeros/a.bin",
+    "bytes": 131120,
+    "sha256": "d0a90ec7792f6338f203c2ff250d188f13c79ee36e8da95c83ae4ae46028ffe3"
+  },
+  {
+    "path": "matmul/inputs/256x256x256-zeros/b.bin",
+    "bytes": 131120,
+    "sha256": "d96190aa08dc4bd278fec9f5c242726d4150ba183e1fca299dcf87c824532487"
+  },
+  {
+    "path": "matmul/inputs/31x33x35-positive/a.bin",
+    "bytes": 2094,
+    "sha256": "3facf6d7f179bfb12036fc656271f6f04d9b2318ac3670036661f446b8ef3002"
+  },
+  {
+    "path": "matmul/inputs/31x33x35-positive/b.bin",
+    "bytes": 2358,
+    "sha256": "0b6f9ea853702c72876151a43175836e63c6c65fee5069815977421b61b6a786"
+  },
+  {
+    "path": "matmul/inputs/31x33x35-signed/a.bin",
+    "bytes": 2094,
+    "sha256": "d509376e2d67087e23b0d08211e504ea632ad0bf67b2913ba71773069c169f4a"
+  },
+  {
+    "path": "matmul/inputs/31x33x35-signed/b.bin",
+    "bytes": 2358,
+    "sha256": "3b2473868ff24ee841c70bb6a34f750941042ce15163c864c2fbf17f55808bbc"
+  },
+  {
+    "path": "matmul/inputs/31x33x35-zeros/a.bin",
+    "bytes": 2094,
+    "sha256": "48fe916e9a82c75aa4fa353f73f183da3bd2683620587eadae4dd32d97d9e05f"
+  },
+  {
+    "path": "matmul/inputs/31x33x35-zeros/b.bin",
+    "bytes": 2358,
+    "sha256": "1fd92d341cbf5b6c4b14ecdafdfe0ad687f586cbc74849e8ecda0a7e32d7e1bd"
+  },
+  {
+    "path": "matmul/inputs/32x32x32-positive/a.bin",
+    "bytes": 2096,
+    "sha256": "6d0128e27b7d965a95892b6979e7785f3b0ec65b662a71d43dae9b165e43a894"
+  },
+  {
+    "path": "matmul/inputs/32x32x32-positive/b.bin",
+    "bytes": 2096,
+    "sha256": "3afbb06cb6e2cf76901953914d39c96bd5cfded329a97457e6c777ae54a529ad"
+  },
+  {
+    "path": "matmul/inputs/32x32x32-signed/a.bin",
+    "bytes": 2096,
+    "sha256": "95db799288f5f5209b9f42f6a7d160038cf736d832bfb0800be5c17d75cc7f40"
+  },
+  {
+    "path": "matmul/inputs/32x32x32-signed/b.bin",
+    "bytes": 2096,
+    "sha256": "001642c8197ef556e75ff2be8914119015048401962b686380747c4ee0f9a252"
+  },
+  {
+    "path": "matmul/inputs/32x32x32-zeros/a.bin",
+    "bytes": 2096,
+    "sha256": "9c1ffb6b243d62a2f64ee1ba717490b5d561cb9ccf8ea033baed9763e49c5f4a"
+  },
+  {
+    "path": "matmul/inputs/32x32x32-zeros/b.bin",
+    "bytes": 2096,
+    "sha256": "58da7249b59a812dcdc655c8df806206f8cfedb334db61b91a91550ab2a8c29e"
+  },
+  {
+    "path": "matmul/inputs/640x640x640-positive/a.bin",
+    "bytes": 819248,
+    "sha256": "895973add1229e266f684182a614963269fad6a921e7c499052f13c4f89ae8ca"
+  },
+  {
+    "path": "matmul/inputs/640x640x640-positive/b.bin",
+    "bytes": 819248,
+    "sha256": "9b549b43dd9f326a6b696981082721d78badfc4db86bb2df6e3831a704eeb92c"
+  },
+  {
+    "path": "matmul/inputs/640x640x640-signed/a.bin",
+    "bytes": 819248,
+    "sha256": "3d0c7aecdeac8accace4bf774f8fa98222d719001646eaa4947280118e6e261e"
+  },
+  {
+    "path": "matmul/inputs/640x640x640-signed/b.bin",
+    "bytes": 819248,
+    "sha256": "a03324928bb37ddbc7621a6a10828ac59c4f16a68516f21c1356c27607a81f6a"
+  },
+  {
+    "path": "matmul/inputs/640x640x640-zeros/a.bin",
+    "bytes": 819248,
+    "sha256": "2ccfd379724741ce9343d9d36ca2a443821a87f8cd4c7f0acf4024023f5f22aa"
+  },
+  {
+    "path": "matmul/inputs/640x640x640-zeros/b.bin",
+    "bytes": 819248,
+    "sha256": "c8a6192cc434e7f8d2100274a79af5943d262789de816568739524e57491e420"
+  },
+  {
+    "path": "matmul/inputs/64x96x64-positive/a.bin",
+    "bytes": 12336,
+    "sha256": "f855044e2eae4d2efc662f93e3f119873b37ba71f70369f6b7a9e3c3f0309c5e"
+  },
+  {
+    "path": "matmul/inputs/64x96x64-positive/b.bin",
+    "bytes": 12336,
+    "sha256": "0910c4064adabdf2cabdfb3b2c2a0ef92299b32660d0c228ca2fa8f138ccb386"
+  },
+  {
+    "path": "matmul/inputs/64x96x64-signed/a.bin",
+    "bytes": 12336,
+    "sha256": "e1fc50d7d1b3c29ebc37ae509e4332285c2550a7c35d6e90363232cb4f3544ff"
+  },
+  {
+    "path": "matmul/inputs/64x96x64-signed/b.bin",
+    "bytes": 12336,
+    "sha256": "d08928fd3a91bc378202ff7b7a0c1e21721c253d1f2be1abe87827d04e6a1491"
+  },
+  {
+    "path": "matmul/inputs/64x96x64-zeros/a.bin",
+    "bytes": 12336,
+    "sha256": "cad4ee4f15ec1f9b923ac6092e42fb4ebbac267ff3b6a491622ded1e7e343272"
+  },
+  {
+    "path": "matmul/inputs/64x96x64-zeros/b.bin",
+    "bytes": 12336,
+    "sha256": "a66ec132b6b888c789ec8f02d8ba47c4b410ca0ec52a31adf1c26696578e3c53"
+  },
+  {
+    "path": "matmul/inputs/7x13x9-positive/a.bin",
+    "bytes": 230,
+    "sha256": "185bfa629e3d46630930586c0d75e00ac8d2e60dc562d41a886eddf3eb88ad28"
+  },
+  {
+    "path": "matmul/inputs/7x13x9-positive/b.bin",
+    "bytes": 282,
+    "sha256": "d40ac8efb962fb399d0ac07d4a72b271aa6c4284db9bb55d37dd8c58155c5708"
+  },
+  {
+    "path": "matmul/inputs/7x13x9-signed/a.bin",
+    "bytes": 230,
+    "sha256": "14802a60c936c93e4fd9fc595f952459868a1624569dc04164e49e2e6d6074a9"
+  },
+  {
+    "path": "matmul/inputs/7x13x9-signed/b.bin",
+    "bytes": 282,
+    "sha256": "6d4fdd2cfab76b0030d516ee5e38ec2f73740b0db2ff7e1a4599223ff4f93b29"
+  },
+  {
+    "path": "matmul/inputs/7x13x9-zeros/a.bin",
+    "bytes": 230,
+    "sha256": "d7d713ef2e9cfe19860fd6fa28666459053e71475977ced7ffd183b21e9c4c66"
+  },
+  {
+    "path": "matmul/inputs/7x13x9-zeros/b.bin",
+    "bytes": 282,
+    "sha256": "93db80976595d05a6dfc4e34564b0c25305bd2559bb4afb9b94e2b49603b9857"
+  }
+]

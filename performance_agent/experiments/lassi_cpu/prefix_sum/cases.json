@@ -1,0 +1,122 @@
+[
+  {
+    "case": "1-random",
+    "size": 1,
+    "pattern": "random"
+  },
+  {
+    "case": "1-zeros",
+    "size": 1,
+    "pattern": "zeros"
+  },
+  {
+    "case": "1-alternating",
+    "size": 1,
+    "pattern": "alternating"
+  },
+  {
+    "case": "1-cancellation",
+    "size": 1,
+    "pattern": "cancellation"
+  },
+  {
+    "case": "7-random",
+    "size": 7,
+    "pattern": "random"
+  },
+  {
+    "case": "7-zeros",
+    "size": 7,
+    "pattern": "zeros"
+  },
+  {
+    "case": "7-alternating",
+    "size": 7,
+    "pattern": "alternating"
+  },
+  {
+    "case": "7-cancellation",
+    "size": 7,
+    "pattern": "cancellation"
+  },
+  {
+    "case": "64-random",
+    "size": 64,
+    "pattern": "random"
+  },
+  {
+    "case": "64-zeros",
+    "size": 64,
+    "pattern": "zeros"
+  },
+  {
+    "case": "64-alternating",
+    "size": 64,
+    "pattern": "alternating"
+  },
+  {
+    "case": "64-cancellation",
+    "size": 64,
+    "pattern": "cancellation"
+  },
+  {
+    "case": "1024-random",
+    "size": 1024,
+    "pattern": "random"
+  },
+  {
+    "case": "1024-zeros",
+    "size": 1024,
+    "pattern": "zeros"
+  },
+  {
+    "case": "1024-alternating",
+    "size": 1024,
+    "pattern": "alternating"
+  },
+  {
+    "case": "1024-cancellation",
+    "size": 1024,
+    "pattern": "cancellation"
+  },
+  {
+    "case": "65536-random",
+    "size": 65536,
+    "pattern": "random"
+  },
+  {
+    "case": "65536-zeros",
+    "size": 65536,
+    "pattern": "zeros"
+  },
+  {
+    "case": "65536-alternating",
+    "size": 65536,
+    "pattern": "alternating"
+  },
+  {
+    "case": "65536-cancellation",
+    "size": 65536,
+    "pattern": "cancellation"
+  },
+  {
+    "case": "1048576-random",
+    "size": 1048576,
+    "pattern": "random"
+  },
+  {
+    "case": "1048576-zeros",
+    "size": 1048576,
+    "pattern": "zeros"
+  },
+  {
+    "case": "1048576-alternating",
+    "size": 1048576,
+    "pattern": "alternating"
+  },
+  {
+    "case": "1048576-cancellation",
+    "size": 1048576,
+    "pattern": "cancellation"
+  }
+]

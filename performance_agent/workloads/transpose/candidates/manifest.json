@@ -1,0 +1,66 @@
+[
+  {
+    "name": "tile8-ij",
+    "tile": 8,
+    "order": "ij",
+    "source": "tile8-ij.cpp",
+    "sha256": "4c18892e5881410937f23379dbae87411fb0246a26830e39015c511e0460848d",
+    "origin": "handwritten-template"
+  },
+  {
+    "name": "tile8-ji",
+    "tile": 8,
+    "order": "ji",
+    "source": "tile8-ji.cpp",
+    "sha256": "0e32e3f15ab6ead1f9ccebc86041334ccf164badb220eef4ddc58dbcff281c3b",
+    "origin": "handwritten-template"
+  },
+  {
+    "name": "tile16-ij",
+    "tile": 16,
+    "order": "ij",
+    "source": "tile16-ij.cpp",
+    "sha256": "91ea31bb7a3daabe0d8900a14257c0e241ed5c4db64e751f820d409608c0fc22",
+    "origin": "handwritten-template"
+  },
+  {
+    "name": "tile16-ji",
+    "tile": 16,
+    "order": "ji",
+    "source": "tile16-ji.cpp",
+    "sha256": "96998b0d44f960953d1c39714c297f93d56227f23a303c91560d4fbda1ebe891",
+    "origin": "handwritten-template"
+  },
+  {
+    "name": "tile32-ij",
+    "tile": 32,
+    "order": "ij",
+    "source": "tile32-ij.cpp",
+    "sha256": "5ecff635e2287b9612ee80d834ee3cd8cfef6a7920dcff242def26da8be4db15",
+    "origin": "handwritten-template"
+  },
+  {
+    "name": "tile32-ji",
+    "tile": 32,
+    "order": "ji",
+    "source": "tile32-ji.cpp",
+    "sha256": "18a7474ceb2e73b335d1f3315a8dba05b2959722d443056c3c5c8953d7acfea5",
+    "origin": "handwritten-template"
+  },
+  {
+    "name": "tile64-ij",
+    "tile": 64,
+    "order": "ij",
+    "source": "tile64-ij.cpp",
+    "sha256": "389f41d57d1cfa74c34501669140d1554c9a7670a38abce79cc72b9c051b40c2",
+    "origin": "handwritten-template"
+  },
+  {
+    "name": "tile64-ji",
+    "tile": 64,
+    "order": "ji",
+    "source": "tile64-ji.cpp",
+    "sha256": "a3d045f762b644fd2cbc3401632e15b4ac6f7b031be380c8aa55f4abf60d0b27",
+    "origin": "handwritten-template"
+  }
+]
